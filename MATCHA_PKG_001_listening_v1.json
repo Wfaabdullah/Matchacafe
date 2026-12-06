@@ -1,0 +1,609 @@
+{
+  "package": {
+    "name": "MATCHA_PKG_001_LISTENING_STARTER",
+    "version": "1.0.0",
+    "type": "listening",
+    "content_items": 4,
+    "exercises": 20,
+    "source_references": "none (all original)",
+    "files": [
+      "MATCHA_PKG_001_listening_v1.json",
+      "MATCHA_PKG_001_listening_scripts.md"
+    ],
+    "missing_elements": [
+      "No recorded audio: use TTS or recording using each item's tts_notes",
+      "No IPA for vocabulary yet",
+      "Not yet linked to grammar/vocabulary lesson IDs",
+      "Only 4 items; library needs many more across all listening types and difficulty levels"
+    ],
+    "import_instructions": "Each object in 'items' is one Listening Lounge lesson. Use content_id as unique key, never overwrite an existing ID without bumping version. Show 'script' only after the learner submits answers. Map 'questions' types: multiple_choice and completion (case-insensitive; accept ';'-separated parts). 'status' is learner progress: not_started/in_progress/completed/needs_review."
+  },
+  "items": [
+    {
+      "content_id": "LISTEN_101",
+      "title": "Hotel check-in and a room problem",
+      "category": "Listening",
+      "subcategory": "Everyday Conversations",
+      "level": "Intermediate",
+      "duration_est_sec": 75,
+      "context": "A guest checks in at a hotel and asks for a quieter room.",
+      "context_ar": "ضيف يسجّل الدخول في فندق ويطلب غرفة أهدأ.",
+      "speakers": [
+        {
+          "name": "Hannah",
+          "role": "Receptionist",
+          "voice": "female",
+          "accent": "British"
+        },
+        {
+          "name": "Omar",
+          "role": "Guest",
+          "voice": "male",
+          "accent": "neutral international"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Hannah",
+          "text": "Good evening, welcome to the Lakeside Hotel. How can I help you?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "Hi, I have a reservation under Al-Harbi. Three nights, starting today."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Let me check. Yes, Mr Al-Harbi, a double room on the fourth floor. Could I see your passport, please?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "Sure, here you are. Actually, I asked for a quiet room, and the booking says it faces the main road."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I'm sorry about that. I can move you to a room at the back, on the sixth floor. It overlooks the garden."
+        },
+        {
+          "speaker": "Omar",
+          "text": "That would be perfect. Is breakfast included?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Yes, it's served from six thirty to ten thirty in the restaurant on the ground floor. The Wi-Fi is free, and the password is on your key card."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Great. What time is check-out?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Eleven o'clock. Here's your key. Your room number is six one two."
+        }
+      ],
+      "skills": [
+        "listening for specific information",
+        "recognising numbers and times",
+        "understanding reasons"
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "type": "multiple_choice",
+          "prompt": "How many nights is the guest staying?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 1,
+          "explanation": "Omar says 'Three nights, starting today.'",
+          "skill": "specific information"
+        },
+        {
+          "id": "Q2",
+          "type": "multiple_choice",
+          "prompt": "Why does Omar want a different room?",
+          "options": [
+            "It is too small",
+            "It is on a low floor",
+            "The original room faces a busy road"
+          ],
+          "answer": 2,
+          "explanation": "He asked for a quiet room, but the booking faces the main road. Option B is wrong: he moves from the 4th to the 6th floor, not because of the floor.",
+          "skill": "reasons"
+        },
+        {
+          "id": "Q3",
+          "type": "completion",
+          "prompt": "Breakfast ends at ____ (time).",
+          "answer": "10:30",
+          "explanation": "Breakfast is 'from six thirty to ten thirty'.",
+          "skill": "numbers and times"
+        },
+        {
+          "id": "Q4",
+          "type": "completion",
+          "prompt": "Room number: ____",
+          "answer": "612",
+          "explanation": "Said as 'six one two'.",
+          "skill": "numbers"
+        },
+        {
+          "id": "Q5",
+          "type": "multiple_choice",
+          "prompt": "What time is check-out?",
+          "options": [
+            "10:00",
+            "11:00",
+            "12:00"
+          ],
+          "answer": 1,
+          "explanation": "'Eleven o'clock.'",
+          "skill": "specific information"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "reservation",
+          "ar": "حجز"
+        },
+        {
+          "word": "overlook",
+          "ar": "يطل على"
+        },
+        {
+          "word": "check-out",
+          "ar": "المغادرة / تسجيل الخروج"
+        },
+        {
+          "word": "faces the main road",
+          "ar": "يطل على الشارع الرئيسي"
+        }
+      ],
+      "useful_expressions": [
+        "I have a reservation under…",
+        "I'm afraid there's been a mistake.",
+        "Is … included?",
+        "That would be perfect."
+      ],
+      "accent_practice": "Listen for the weak form of 'to' and 'at' in 'from six thirty to ten thirty'. Repeat with natural rhythm.",
+      "tts_notes": "Two voices: Hannah (British female), Omar (male). Read numbers in words as written; short pause between turns.",
+      "version": "1.0.0",
+      "language": "English with Arabic support",
+      "source_classification": "Original MATCHA CAFE Content (not derived from any uploaded book)",
+      "source_references": [],
+      "prerequisites": [],
+      "related_lessons": [],
+      "status": "not_started",
+      "audio_status": "script_only_needs_tts_or_recording"
+    },
+    {
+      "content_id": "LISTEN_102",
+      "title": "Lecture: Urban heat islands",
+      "category": "Listening",
+      "subcategory": "Academic Lectures",
+      "level": "Upper Intermediate",
+      "duration_est_sec": 95,
+      "context": "An environmental science lecturer introduces why cities are warmer than the countryside.",
+      "context_ar": "محاضرة علمية عن سبب كون المدن أدفأ من الريف.",
+      "speakers": [
+        {
+          "name": "Dr Fischer",
+          "role": "Lecturer",
+          "voice": "female",
+          "accent": "British or neutral"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dr Fischer",
+          "text": "Today I'd like to talk about urban heat islands. Cities are often several degrees warmer than the surrounding countryside, particularly at night. There are three main causes."
+        },
+        {
+          "speaker": "Dr Fischer",
+          "text": "First, materials. Asphalt and concrete absorb heat during the day and release it slowly after sunset. Second, a lack of vegetation. Plants cool the air, and trees provide shade. Third, waste heat from vehicles, air conditioning and industry."
+        },
+        {
+          "speaker": "Dr Fischer",
+          "text": "In some large cities, the difference can reach as much as seven degrees Celsius. So what can be done? Options include green roofs, planting street trees, and using light-coloured pavement that reflects sunlight."
+        },
+        {
+          "speaker": "Dr Fischer",
+          "text": "One European study found that adding trees along main streets lowered surface temperatures by around two degrees. Green roofs are effective too, but they are expensive to install, which is why many city councils begin with tree planting."
+        }
+      ],
+      "skills": [
+        "note completion",
+        "following a lecture structure",
+        "recognising numbers",
+        "understanding reasons"
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "type": "completion",
+          "prompt": "Cities are warmer than the countryside, especially at ____.",
+          "answer": "night",
+          "explanation": "'particularly at night'.",
+          "skill": "note completion"
+        },
+        {
+          "id": "Q2",
+          "type": "completion",
+          "prompt": "Materials that absorb heat: asphalt and ____.",
+          "answer": "concrete",
+          "explanation": "Stated in the second paragraph.",
+          "skill": "note completion"
+        },
+        {
+          "id": "Q3",
+          "type": "completion",
+          "prompt": "The difference can reach ____ °C.",
+          "answer": "7",
+          "explanation": "'as much as seven degrees Celsius'.",
+          "skill": "numbers"
+        },
+        {
+          "id": "Q4",
+          "type": "completion",
+          "prompt": "Solutions: green roofs, street ____, and light-coloured ____.",
+          "answer": "trees; pavement",
+          "explanation": "Both stated in the third paragraph.",
+          "skill": "note completion"
+        },
+        {
+          "id": "Q5",
+          "type": "multiple_choice",
+          "prompt": "Why do many councils start with tree planting?",
+          "options": [
+            "Trees are more effective than green roofs",
+            "Green roofs cost a lot to install",
+            "Residents prefer trees"
+          ],
+          "answer": 1,
+          "explanation": "'Green roofs are effective too, but they are expensive.' Option A is wrong: the lecturer says both are effective.",
+          "skill": "reasons"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "vegetation",
+          "ar": "الغطاء النباتي"
+        },
+        {
+          "word": "waste heat",
+          "ar": "الحرارة المهدرة"
+        },
+        {
+          "word": "surface temperature",
+          "ar": "درجة حرارة السطح"
+        },
+        {
+          "word": "pavement",
+          "ar": "الرصيف / الأرضية المعبّدة"
+        }
+      ],
+      "useful_expressions": [
+        "There are three main causes.",
+        "First… Second… Third…",
+        "So what can be done?",
+        "which is why…"
+      ],
+      "accent_practice": "Practise signpost phrases with falling intonation: 'First, materials.' 'Second, a lack of vegetation.'",
+      "tts_notes": "One voice, steady lecture pace, pause 1 second between paragraphs.",
+      "version": "1.0.0",
+      "language": "English with Arabic support",
+      "source_classification": "Original MATCHA CAFE Content (not derived from any uploaded book)",
+      "source_references": [],
+      "prerequisites": [],
+      "related_lessons": [],
+      "status": "not_started",
+      "audio_status": "script_only_needs_tts_or_recording"
+    },
+    {
+      "content_id": "LISTEN_103",
+      "title": "Business meeting: Q3 budget review",
+      "category": "Listening",
+      "subcategory": "Business Discussions",
+      "level": "Upper Intermediate",
+      "duration_est_sec": 70,
+      "context": "A manager, an analyst and a marketing lead review quarterly spending.",
+      "context_ar": "اجتماع لمراجعة ميزانية الربع الثالث.",
+      "speakers": [
+        {
+          "name": "Sara",
+          "role": "Manager",
+          "voice": "female"
+        },
+        {
+          "name": "Khalid",
+          "role": "Financial analyst",
+          "voice": "male"
+        },
+        {
+          "name": "Tom",
+          "role": "Marketing lead",
+          "voice": "male",
+          "accent": "American"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Sara",
+          "text": "Let's start with the Q3 budget. Khalid, where do we stand?"
+        },
+        {
+          "speaker": "Khalid",
+          "text": "Overall we're four percent under budget, mainly because travel costs fell. However, marketing is over by about twelve thousand dollars."
+        },
+        {
+          "speaker": "Tom",
+          "text": "That's because we launched the social media campaign two weeks early. It brought a fifteen percent rise in online orders."
+        },
+        {
+          "speaker": "Sara",
+          "text": "Understood, but we need to be careful. Khalid, can you prepare a Q4 forecast by next Wednesday?"
+        },
+        {
+          "speaker": "Khalid",
+          "text": "Of course. Should I include the campaign costs?"
+        },
+        {
+          "speaker": "Sara",
+          "text": "Yes. And Tom, please send him the invoices by Monday."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Will do."
+        }
+      ],
+      "skills": [
+        "identifying main ideas",
+        "recognising numbers",
+        "following responsibilities and deadlines"
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "type": "multiple_choice",
+          "prompt": "Overall, spending in Q3 is…",
+          "options": [
+            "4% under budget",
+            "4% over budget",
+            "12% under budget"
+          ],
+          "answer": 0,
+          "explanation": "'four percent under budget'. The twelve thousand dollars refers to marketing only.",
+          "skill": "numbers"
+        },
+        {
+          "id": "Q2",
+          "type": "multiple_choice",
+          "prompt": "Why is marketing over budget?",
+          "options": [
+            "Travel costs rose",
+            "The campaign started early",
+            "Invoices were late"
+          ],
+          "answer": 1,
+          "explanation": "'launched the social media campaign two weeks early'.",
+          "skill": "reasons"
+        },
+        {
+          "id": "Q3",
+          "type": "multiple_choice",
+          "prompt": "What was the result of the campaign?",
+          "options": [
+            "15% more online orders",
+            "15% lower costs",
+            "15% more staff"
+          ],
+          "answer": 0,
+          "explanation": "'a fifteen percent rise in online orders'.",
+          "skill": "specific information"
+        },
+        {
+          "id": "Q4",
+          "type": "completion",
+          "prompt": "Khalid must prepare the Q4 forecast by ____.",
+          "answer": "Wednesday",
+          "explanation": "'by next Wednesday'.",
+          "skill": "deadlines"
+        },
+        {
+          "id": "Q5",
+          "type": "completion",
+          "prompt": "Tom must send the invoices by ____.",
+          "answer": "Monday",
+          "explanation": "'by Monday'.",
+          "skill": "deadlines"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "forecast",
+          "ar": "توقعات"
+        },
+        {
+          "word": "under/over budget",
+          "ar": "أقل/أكثر من الميزانية"
+        },
+        {
+          "word": "invoice",
+          "ar": "فاتورة"
+        },
+        {
+          "word": "rise",
+          "ar": "ارتفاع"
+        }
+      ],
+      "useful_expressions": [
+        "Where do we stand?",
+        "We're … under budget.",
+        "Will do.",
+        "Should I include…?"
+      ],
+      "accent_practice": "Notice the stress on figures: FOUR percent, TWELVE thousand, FIFteen percent (stress shifts with context).",
+      "tts_notes": "Three voices; Tom may be American to expose the learner to a second accent.",
+      "version": "1.0.0",
+      "language": "English with Arabic support",
+      "source_classification": "Original MATCHA CAFE Content (not derived from any uploaded book)",
+      "source_references": [],
+      "prerequisites": [],
+      "related_lessons": [],
+      "status": "not_started",
+      "audio_status": "script_only_needs_tts_or_recording"
+    },
+    {
+      "content_id": "LISTEN_104",
+      "title": "Phone call: rescheduling an interview",
+      "category": "Listening",
+      "subcategory": "Telephone Conversations",
+      "level": "Beginner",
+      "duration_est_sec": 60,
+      "context": "A candidate calls a company to change her interview time.",
+      "context_ar": "مكالمة هاتفية لتغيير موعد مقابلة عمل.",
+      "speakers": [
+        {
+          "name": "Receptionist",
+          "role": "Brightway Consulting",
+          "voice": "female"
+        },
+        {
+          "name": "Layla",
+          "role": "Candidate",
+          "voice": "female"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good morning, Brightway Consulting."
+        },
+        {
+          "speaker": "Layla",
+          "text": "Good morning. I'm calling about my interview for the analyst position. It's on Tuesday the fourteenth, but I have a conflict."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me see. Layla Mansour, is that right? M-A-N-S-O-U-R."
+        },
+        {
+          "speaker": "Layla",
+          "text": "Yes, that's right."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Could we move it to Thursday the sixteenth at two thirty?"
+        },
+        {
+          "speaker": "Layla",
+          "text": "Thursday works. Could it be a bit earlier, perhaps eleven?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Eleven is available. I'll send a confirmation to your email. Is it layla dot m at mail dot com?"
+        },
+        {
+          "speaker": "Layla",
+          "text": "Almost. It's layla dot m nine two at mail dot com."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Got it. Please arrive ten minutes early and bring your ID."
+        }
+      ],
+      "skills": [
+        "recognising dates and times",
+        "spelling and email addresses",
+        "noticing corrections"
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "type": "completion",
+          "prompt": "Original interview date: Tuesday the ____",
+          "answer": "14th",
+          "explanation": "'Tuesday the fourteenth'.",
+          "skill": "dates"
+        },
+        {
+          "id": "Q2",
+          "type": "completion",
+          "prompt": "New interview: Thursday the ____ at ____",
+          "answer": "16th; 11:00",
+          "explanation": "The receptionist offers 2:30, but Layla asks for eleven and it is available.",
+          "skill": "noticing corrections"
+        },
+        {
+          "id": "Q3",
+          "type": "completion",
+          "prompt": "Correct email: layla.m____@mail.com",
+          "answer": "92",
+          "explanation": "Layla corrects the receptionist: 'layla dot m nine two'.",
+          "skill": "spelling and emails"
+        },
+        {
+          "id": "Q4",
+          "type": "multiple_choice",
+          "prompt": "What should Layla bring?",
+          "options": [
+            "A CV",
+            "Her ID",
+            "A laptop"
+          ],
+          "answer": 1,
+          "explanation": "'bring your ID'.",
+          "skill": "specific information"
+        },
+        {
+          "id": "Q5",
+          "type": "multiple_choice",
+          "prompt": "When should she arrive?",
+          "options": [
+            "Ten minutes early",
+            "At 11:00 exactly",
+            "Thirty minutes early"
+          ],
+          "answer": 0,
+          "explanation": "'arrive ten minutes early'.",
+          "skill": "specific information"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "conflict (scheduling)",
+          "ar": "تعارض في الجدول"
+        },
+        {
+          "word": "confirmation",
+          "ar": "تأكيد"
+        },
+        {
+          "word": "position",
+          "ar": "وظيفة / منصب"
+        },
+        {
+          "word": "available",
+          "ar": "متاح"
+        }
+      ],
+      "useful_expressions": [
+        "I'm calling about…",
+        "I have a conflict.",
+        "Thursday works for me.",
+        "Could it be a bit earlier?"
+      ],
+      "accent_practice": "Practise saying dates (the fourteenth) and spelling letters clearly: M-A-N-S-O-U-R.",
+      "tts_notes": "Two female voices, clearly different. Spell the surname slowly with pauses between letters.",
+      "version": "1.0.0",
+      "language": "English with Arabic support",
+      "source_classification": "Original MATCHA CAFE Content (not derived from any uploaded book)",
+      "source_references": [],
+      "prerequisites": [],
+      "related_lessons": [],
+      "status": "not_started",
+      "audio_status": "script_only_needs_tts_or_recording"
+    }
+  ]
+}
