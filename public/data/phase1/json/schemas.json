@@ -1,0 +1,217 @@
+{
+  "_envelope_shared_by_all": {
+    "content_id": "string, immutable, e.g. GRAM-001",
+    "content_type": "string (lesson | vocabulary_entry | question | model_answer | dialogue | reading_passage | listening_item | test | topic_card | achievement)",
+    "title": "string",
+    "category": "string",
+    "subject": "string",
+    "module": "string",
+    "topic": "string",
+    "level_cefr": "A1|A2|B1|B2|C1|C2",
+    "level_label": "Beginner|Intermediate|Upper Intermediate|Advanced|IELTS Band 7+",
+    "skill": "grammar|pronunciation|writing|speaking|reading|listening|vocabulary",
+    "language": "English with Arabic support",
+    "status_learning": "not_started|in_progress|completed|needs_review  (learner-side; stored per user, not in content)",
+    "status_production": "planned|researched|developed|reviewed|ready_for_import",
+    "version": "semver string",
+    "revision_log": "[{version, date, change, author}]",
+    "prerequisites": "[content_id]",
+    "related_lessons": "[content_id]",
+    "source_references": "[{source_id, book_title, chapter, page_printed, page_pdf, relation: source_derived|own_explanation|new_example|independent_research, note}]",
+    "audio_required": "boolean",
+    "audio_assets": "[{asset_id, status: needed|requested|available, description}]",
+    "review": "{language_check, answer_key_audit, arabic_review, copyright_check: each 'pending|done' + reviewer + date}"
+  },
+  "lesson_grammar": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "learning_objectives": "[string]",
+      "explanation_en": "markdown string (detailed, not shortened)",
+      "explanation_ar": "Arabic markdown string",
+      "structures_formulas": "[{name, formula}]",
+      "forms": "{positive, negative, question}",
+      "examples": "{general:[{en, ar}], academic:[{en, ar}], business:[{en, ar}], conversation:[{en, ar}]}",
+      "common_mistakes": "[{incorrect, correct, why_en, why_ar}]",
+      "comparisons": "[{with_content_id, summary_en, summary_ar}]",
+      "practice_questions": "[question objects, see 'question']",
+      "answer_key": "[{question_id, answer, explanation_en, explanation_ar}]",
+      "revision_summary": "{en, ar}"
+    }
+  },
+  "lesson_pronunciation": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "ipa_symbols": "[string]",
+      "sound_descriptions": "[string]",
+      "example_words": "[{word, ipa}]",
+      "example_sentences": "[string]",
+      "common_mistakes": "[string]",
+      "repetition_exercises": "[object]",
+      "minimal_pair_exercises": "[{a, b, ipa_a, ipa_b}]",
+      "audio_assets": "REQUIRED list - real audio must exist before the lesson is 'ready_for_import'"
+    }
+  },
+  "vocabulary_entry": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "headword": "string",
+      "pos": "string",
+      "arabic_meaning": "string",
+      "ipa_uk": "string",
+      "ipa_us": "string|null",
+      "definition": "string (original wording)",
+      "register": "formal|neutral|informal|technical|...",
+      "cefr_level_tag": "A1-C2 (EVP-based only if verified against SRC-003)",
+      "synonyms": "[{word, difference_note}]",
+      "collocations": "[string]",
+      "example_general": "string",
+      "example_academic": "string",
+      "example_business": "string",
+      "common_misuse": "string",
+      "word_family": "[{word, pos}]",
+      "source_references": "unit-level reference e.g. SRC-005 unit 92"
+    }
+  },
+  "question": {
+    "fields": {
+      "question_id": "string",
+      "content_id_parent": "string",
+      "type": "multiple_choice|true_false_not_given|matching|completion|error_correction|sentence_builder|word_formation|open_response|speaking_prompt",
+      "stem": "string",
+      "options": "[{id, text}]",
+      "correct": "[option ids or accepted answer strings]",
+      "accepted_variants": "[string]",
+      "explanation_en": "string",
+      "explanation_ar": "string|null",
+      "distractor_explanations": "{option_id: string}",
+      "skill_tags": "[string]",
+      "linked_lessons": "[content_id]",
+      "difficulty": "Beginner|Intermediate|Upper Intermediate|Advanced|IELTS Band 7+",
+      "origin": "original|source_inspired",
+      "source_references": "[...]"
+    }
+  },
+  "model_answer": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "writing_type": "string",
+      "topic": "string",
+      "difficulty": "string",
+      "prompt": "string (original prompt)",
+      "answer_text": "string",
+      "word_count": "int",
+      "band_estimate_educational": "string like '7.5' - labelled estimate",
+      "estimate_disclaimer": "Fixed text: educational estimate, not an official IELTS score",
+      "structure_explanation": "string",
+      "vocabulary": "[string]",
+      "advanced_expressions": "[string]",
+      "collocations": "[string]",
+      "grammar_structures": "[string]",
+      "cohesive_devices": "[string]",
+      "alternative_expressions": "[{original, alternatives}]",
+      "common_mistakes": "[string]",
+      "why_effective": "string"
+    }
+  },
+  "dialogue_scenario": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "context": "string",
+      "difficulty": "string",
+      "speakers": "[string]",
+      "dialogue": "[{speaker, en, ar}]",
+      "vocabulary": "[object]",
+      "useful_expressions": "[string]",
+      "professional_alternatives": "[string]",
+      "pronunciation_notes": "[string]",
+      "grammar_used": "[content_id]",
+      "alternative_responses": "[string]",
+      "practice_questions": "[question]",
+      "role_play": "{instructions, role_a, role_b}",
+      "audio_assets": "optional"
+    }
+  },
+  "reading_passage": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "passage_text": "string (original)",
+      "word_count": "int",
+      "topic": "string",
+      "questions": "[question]",
+      "answer_key": "[...]",
+      "skill_tags": "[string]",
+      "origin": "original"
+    }
+  },
+  "listening_item": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "script": "string (original)",
+      "section_type": "string",
+      "questions": "[question]",
+      "answer_key": "[...]",
+      "audio_assets": "REQUIRED",
+      "status_audio": "blocked_audio|available",
+      "accent_label": "string"
+    }
+  },
+  "test": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "test_category_id": "TEST-WRI|TEST-REA|TEST-LIS|TEST-SPE|TEST-GVT",
+      "subtype_id": "string",
+      "modes_supported": "[practice|exam|daily_challenge]",
+      "time_limit_minutes": "int|null",
+      "sections": "[{title, instructions, question_ids}]",
+      "pass_guidance": "string",
+      "auto_gradable": "boolean",
+      "result_metrics": "[string]"
+    }
+  },
+  "topic_card": {
+    "extends": "_envelope_shared_by_all",
+    "fields": {
+      "topic": "string",
+      "subtopic": "string",
+      "introduction": "string",
+      "background": "string",
+      "vocabulary": "[vocabulary_entry refs]",
+      "advanced_expressions": "[string]",
+      "discussion_questions": "[string]",
+      "speaking_practice": "string",
+      "reading_recommendations": "[{title, why, url_if_verified}]",
+      "listening_recommendations": "[...]",
+      "youtube_search_phrases": "[string]",
+      "summary_writing_exercise": "string"
+    }
+  },
+  "achievement": {
+    "fields": {
+      "achievement_id": "string",
+      "name": "string",
+      "trigger": "string",
+      "qualifying_rule": "string",
+      "xp": "int",
+      "coins": "int",
+      "sticker_theme": "string",
+      "linked_content_ids": "[string]"
+    }
+  },
+  "source_record": {
+    "fields": {
+      "see": "json/source_register.json"
+    }
+  },
+  "inbox_item": {
+    "note": "Per-learner record in My Learning Inbox; references content by content_id.",
+    "fields": {
+      "user_id": "string",
+      "content_id": "string",
+      "learning_status": "not_started|in_progress|completed|needs_review",
+      "last_opened": "datetime",
+      "best_score": "number|null",
+      "attempts": "int",
+      "notes": "string"
+    }
+  }
+}

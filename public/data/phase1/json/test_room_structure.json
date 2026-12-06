@@ -1,0 +1,331 @@
+{
+  "name": "Matcha Test Room",
+  "version": "0.1.0",
+  "status": "planned",
+  "categories": [
+    {
+      "category_id": "TEST-WRI",
+      "name": "Writing Tests",
+      "ui_card": "Writing Tests",
+      "subtypes": [
+        {
+          "id": "TEST-WRI-ESS",
+          "name": "Essay Writing (IELTS Task 2 style)",
+          "grading": "self_assess_with_rubric",
+          "timed_default_min": 40,
+          "min_words": 250
+        },
+        {
+          "id": "TEST-WRI-RPT",
+          "name": "Report Writing (workplace / academic)",
+          "grading": "self_assess_with_rubric",
+          "timed_default_min": 30,
+          "min_words": 200
+        },
+        {
+          "id": "TEST-WRI-LET",
+          "name": "Letters (IELTS General Training style)",
+          "grading": "self_assess_with_rubric",
+          "timed_default_min": 20,
+          "min_words": 150
+        },
+        {
+          "id": "TEST-WRI-GRF",
+          "name": "Graphs and Charts (IELTS Task 1 style)",
+          "grading": "self_assess_with_rubric",
+          "timed_default_min": 20,
+          "min_words": 150
+        },
+        {
+          "id": "TEST-WRI-EML",
+          "name": "Business Emails",
+          "grading": "self_assess_with_rubric",
+          "timed_default_min": 15,
+          "min_words": 120
+        },
+        {
+          "id": "TEST-WRI-PAR",
+          "name": "Paraphrasing",
+          "grading": "auto_partial_plus_model",
+          "timed_default_min": 10,
+          "min_words": 0
+        }
+      ],
+      "feedback": [
+        "Model answer",
+        "Criteria checklist (Task Response/Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy)",
+        "Language upgrade suggestions",
+        "Linked revision lessons"
+      ],
+      "caution": "Feedback is educational and automated/self-assessed. It is NOT an official IELTS examiner score. Band estimates must be labelled 'educational estimate'."
+    },
+    {
+      "category_id": "TEST-REA",
+      "name": "Reading Tests",
+      "ui_card": "Reading Tests",
+      "subtypes": [
+        {
+          "id": "TEST-REA-MCQ",
+          "name": "Multiple Choice",
+          "grading": "auto",
+          "timed_default_min": 20
+        },
+        {
+          "id": "TEST-REA-TFN",
+          "name": "True / False / Not Given (and Yes / No / Not Given)",
+          "grading": "auto",
+          "timed_default_min": 20
+        },
+        {
+          "id": "TEST-REA-MHD",
+          "name": "Matching Headings (and other matching)",
+          "grading": "auto",
+          "timed_default_min": 20
+        },
+        {
+          "id": "TEST-REA-SEN",
+          "name": "Sentence / Summary Completion",
+          "grading": "auto_with_accepted_variants",
+          "timed_default_min": 20
+        },
+        {
+          "id": "TEST-REA-CMP",
+          "name": "Reading Comprehension (mixed, full passage)",
+          "grading": "auto",
+          "timed_default_min": 20
+        },
+        {
+          "id": "TEST-REA-FULL",
+          "name": "Full Reading Mock (3 passages, 40 items, 60 min)",
+          "grading": "auto",
+          "timed_default_min": 60
+        }
+      ],
+      "feedback": [
+        "Correct answer",
+        "Evidence location in passage",
+        "Why each wrong option fails (MCQ/TFNG)",
+        "Skill tag + linked lesson",
+        "Vocabulary list"
+      ],
+      "caution": "All passages and items are original. No official IELTS questions are reproduced."
+    },
+    {
+      "category_id": "TEST-LIS",
+      "name": "Listening Tests",
+      "ui_card": "Listening Tests",
+      "subtypes": [
+        {
+          "id": "TEST-LIS-CON",
+          "name": "Conversations (Sections 1 and 3 style)",
+          "grading": "auto",
+          "timed_default_min": 15
+        },
+        {
+          "id": "TEST-LIS-LEC",
+          "name": "Academic Lectures (Section 4 style)",
+          "grading": "auto",
+          "timed_default_min": 15
+        },
+        {
+          "id": "TEST-LIS-NOT",
+          "name": "Note Completion",
+          "grading": "auto_with_accepted_variants",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-LIS-MCQ",
+          "name": "Multiple Choice",
+          "grading": "auto",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-LIS-MAP",
+          "name": "Map / Plan Labelling",
+          "grading": "auto",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-LIS-FULL",
+          "name": "Full Listening Mock (4 parts, 40 items, ~30 min, heard once)",
+          "grading": "auto",
+          "timed_default_min": 40
+        }
+      ],
+      "feedback": [
+        "Correct answer",
+        "Script excerpt with the answer highlighted",
+        "Paraphrase map (question wording vs script wording)",
+        "Distractor explanation"
+      ],
+      "caution": "Written scripts are NOT a listening test. Each item needs an audio recording (TTS or human); items stay 'blocked_audio' until audio exists. IELTS plays the recording once only; Exam Mode must do the same."
+    },
+    {
+      "category_id": "TEST-SPE",
+      "name": "Speaking Tests",
+      "ui_card": "Speaking Tests",
+      "subtypes": [
+        {
+          "id": "TEST-SPE-P1",
+          "name": "IELTS Speaking Part 1",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 5
+        },
+        {
+          "id": "TEST-SPE-P2",
+          "name": "IELTS Speaking Part 2 (1 min prep, 1-2 min talk)",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 4
+        },
+        {
+          "id": "TEST-SPE-P3",
+          "name": "IELTS Speaking Part 3",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 5
+        },
+        {
+          "id": "TEST-SPE-DLY",
+          "name": "Daily Conversations",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 5
+        },
+        {
+          "id": "TEST-SPE-BUS",
+          "name": "Business Discussions",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 6
+        },
+        {
+          "id": "TEST-SPE-SIT",
+          "name": "Describe a Situation",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 3
+        },
+        {
+          "id": "TEST-SPE-OPN",
+          "name": "Opinion Questions",
+          "grading": "self_assess_with_model",
+          "timed_default_min": 3
+        }
+      ],
+      "feedback": [
+        "Strong model response",
+        "Useful expressions",
+        "Vocabulary",
+        "Grammar structures",
+        "Suggested improvements",
+        "Alternative ways to say the same idea"
+      ],
+      "caution": "No audio is analysed. The platform must NOT claim to evaluate pronunciation or fluency. Self-assessment checklist only."
+    },
+    {
+      "category_id": "TEST-GVT",
+      "name": "Grammar and Vocabulary Tests",
+      "ui_card": "Grammar & Vocabulary",
+      "subtypes": [
+        {
+          "id": "TEST-GVT-COR",
+          "name": "Grammar Correction",
+          "grading": "auto",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-GVT-SEN",
+          "name": "Sentence Building",
+          "grading": "auto_with_accepted_variants",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-GVT-SYN",
+          "name": "Advanced Synonyms",
+          "grading": "auto",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-GVT-COL",
+          "name": "Collocations",
+          "grading": "auto",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-GVT-WFM",
+          "name": "Word Formation",
+          "grading": "auto_with_accepted_variants",
+          "timed_default_min": 10
+        },
+        {
+          "id": "TEST-GVT-ERR",
+          "name": "Error Detection",
+          "grading": "auto",
+          "timed_default_min": 10
+        }
+      ],
+      "feedback": [
+        "Correct answer",
+        "Rule explanation",
+        "Why each distractor fails",
+        "Linked grammar lesson",
+        "Useful vocabulary"
+      ],
+      "caution": "Every grammar item is original and independently checked; items from SRC-002 are never copied."
+    }
+  ],
+  "modes": [
+    {
+      "mode": "practice",
+      "ui_label": "Practice Mode",
+      "rules": "One question at a time; immediate feedback after each answer; explanation always shown; no timer; can retry."
+    },
+    {
+      "mode": "exam",
+      "ui_label": "Exam Mode",
+      "rules": "Timed; no feedback until submission; full results report afterwards; autosubmit at time-out; listening audio plays once."
+    },
+    {
+      "mode": "daily_challenge",
+      "ui_label": "Daily Challenge",
+      "rules": "One short test per day (5-10 min). Rotation: deterministic by date so it is the same for the learner all day; avoids repeating a category two days in a row."
+    }
+  ],
+  "difficulty_levels": [
+    "Beginner",
+    "Intermediate",
+    "Upper Intermediate",
+    "Advanced",
+    "IELTS Band 7+"
+  ],
+  "difficulty_ui_note": "Your spec defines 5 difficulty levels (Beginner, Intermediate, Upper Intermediate, Advanced, IELTS Band 7+). The mock-up of the Test Room shows only 4 (Beginner, Intermediate, Advanced, Band 7+). Recommendation: keep all 5 in the data model; Manus decides whether the UI shows 4 or 5.",
+  "daily_challenge_rotation_proposal": [
+    "Grammar & Vocabulary",
+    "Reading",
+    "Writing (Paraphrasing / short task)",
+    "Listening",
+    "Speaking (self-assessment)",
+    "Mixed",
+    "Topic Wheel challenge"
+  ],
+  "result_metrics": [
+    "score_raw",
+    "score_percent",
+    "estimated_band_educational (reading/listening conversion table - to be researched)",
+    "time_taken",
+    "skill_breakdown",
+    "weak_topics",
+    "suggested_revision_lessons"
+  ],
+  "test_bank_targets_note": "Targets are proposals for sizing only. Nothing below exists yet.",
+  "item_types_supported": [
+    "multiple_choice",
+    "true_false_not_given",
+    "yes_no_not_given",
+    "matching",
+    "sentence_completion",
+    "note_completion",
+    "map_label",
+    "error_correction",
+    "sentence_builder",
+    "word_formation",
+    "open_response_self_assess",
+    "speaking_prompt_self_assess"
+  ]
+}

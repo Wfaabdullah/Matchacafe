@@ -1,0 +1,184 @@
+{
+  "version": "0.1.0",
+  "status": "proposal",
+  "triggers": [
+    {
+      "id": "GM-01",
+      "trigger": "Complete a grammar lesson",
+      "qualifying_rule": "Read lesson + score >= 70% on its practice set",
+      "xp": 30,
+      "coins": 10,
+      "achievement": "First Rule Learned",
+      "sticker_theme": "Matcha latte art"
+    },
+    {
+      "id": "GM-02",
+      "trigger": "Finish a reading passage",
+      "qualifying_rule": "Attempt all items; time spent >= 50% of suggested time",
+      "xp": 40,
+      "coins": 12,
+      "achievement": "Bookworm Sip",
+      "sticker_theme": "Tea and books"
+    },
+    {
+      "id": "GM-03",
+      "trigger": "Complete a listening test",
+      "qualifying_rule": "All items answered after one play-through",
+      "xp": 40,
+      "coins": 12,
+      "achievement": "Good Listener",
+      "sticker_theme": "Headphones and flowers"
+    },
+    {
+      "id": "GM-04",
+      "trigger": "Write an essay",
+      "qualifying_rule": "Meets minimum word count and self-assessment checklist submitted",
+      "xp": 60,
+      "coins": 20,
+      "achievement": "Wordsmith",
+      "sticker_theme": "Fountain pen and petals"
+    },
+    {
+      "id": "GM-05",
+      "trigger": "Complete a speaking scenario",
+      "qualifying_rule": "Model answer opened after the learner's attempt; self-check submitted",
+      "xp": 40,
+      "coins": 12,
+      "achievement": "Chatty Cafe Regular",
+      "sticker_theme": "Speech bubbles"
+    },
+    {
+      "id": "GM-06",
+      "trigger": "Learn 20 new words",
+      "qualifying_rule": "20 distinct words marked 'learned' AND passed a quick recall check",
+      "xp": 25,
+      "coins": 8,
+      "achievement": "Vocabulary Gardener",
+      "sticker_theme": "Seedlings"
+    },
+    {
+      "id": "GM-07",
+      "trigger": "Finish a weekly learning challenge",
+      "qualifying_rule": "All 5 weekly tasks completed",
+      "xp": 150,
+      "coins": 50,
+      "achievement": "Weekly Warrior",
+      "sticker_theme": "Cherry blossoms"
+    },
+    {
+      "id": "GM-08",
+      "trigger": "Complete a full IELTS mock test (all 4 skills)",
+      "qualifying_rule": "Exam Mode, all sections submitted",
+      "xp": 300,
+      "coins": 100,
+      "achievement": "Mock Test Master",
+      "sticker_theme": "Golden tea set"
+    },
+    {
+      "id": "GM-09",
+      "trigger": "Complete a full Reading or Listening mock",
+      "qualifying_rule": "Exam Mode, 40 items",
+      "xp": 120,
+      "coins": 40,
+      "achievement": "Full-Length Focus",
+      "sticker_theme": "Matcha cake"
+    },
+    {
+      "id": "GM-10",
+      "trigger": "Daily challenge completed",
+      "qualifying_rule": "Finish the day's challenge",
+      "xp": 20,
+      "coins": 5,
+      "achievement": "Daily Sip",
+      "sticker_theme": "Calendar bunny"
+    },
+    {
+      "id": "GM-11",
+      "trigger": "3-day / 7-day / 30-day study streak",
+      "qualifying_rule": "At least one qualifying activity per calendar day",
+      "xp": "50 / 120 / 400",
+      "coins": "15 / 40 / 150",
+      "achievement": "Streak: Warm Cup / Steady Brew / Matcha Master",
+      "sticker_theme": "Steaming cups"
+    },
+    {
+      "id": "GM-12",
+      "trigger": "Pronunciation lesson with self-recording",
+      "qualifying_rule": "Completes all repetition exercises and marks self-recording done (not analysed)",
+      "xp": 30,
+      "coins": 10,
+      "achievement": "Sound Explorer",
+      "sticker_theme": "Microphone and flowers"
+    },
+    {
+      "id": "GM-13",
+      "trigger": "Score improvement",
+      "qualifying_rule": "+10 percentage points over the learner's previous attempt in the same test type",
+      "xp": 50,
+      "coins": 20,
+      "achievement": "Level Up",
+      "sticker_theme": "Rising sun"
+    },
+    {
+      "id": "GM-14",
+      "trigger": "Revisit a 'Needs Review' item and pass it",
+      "qualifying_rule": "Pass on re-attempt",
+      "xp": 35,
+      "coins": 10,
+      "achievement": "Second Chance",
+      "sticker_theme": "Pressed flower"
+    },
+    {
+      "id": "GM-15",
+      "trigger": "Topic Wheel completed",
+      "qualifying_rule": "Reads topic card, does speaking practice and summary writing",
+      "xp": 80,
+      "coins": 25,
+      "achievement": "Wheel Spinner",
+      "sticker_theme": "Spinning wheel"
+    },
+    {
+      "id": "GM-16",
+      "trigger": "Complete a learning module",
+      "qualifying_rule": "All lessons in a module reach 'Completed'",
+      "xp": 200,
+      "coins": 60,
+      "achievement": "Module Complete",
+      "sticker_theme": "Furniture voucher theme"
+    }
+  ],
+  "rules": [
+    "Rewards only fire from completed learning activities that meet a qualifying rule - never from simply opening a page.",
+    "Each content_id can pay out its full reward once; repeats pay 25% (to prevent farming).",
+    "Timed minimums prevent instant-click completion.",
+    "XP / coin values are first-draft proposals for Manus to balance against shop prices; they are not tested numbers.",
+    "The mock-up shows coins, gems and an energy bar; gems/energy economies are not defined here (open question)."
+  ],
+  "milestones": [
+    {
+      "id": "MS-01",
+      "name": "Diagnostic completed",
+      "description": "Placement test done; starting level set"
+    },
+    {
+      "id": "MS-02",
+      "name": "Week 2: Foundations checked",
+      "description": "Tense and sentence-structure checkpoints passed"
+    },
+    {
+      "id": "MS-03",
+      "name": "Task 1 and Task 2 basics",
+      "description": "First scored self-assessed Task 1 and Task 2"
+    },
+    {
+      "id": "MS-04",
+      "name": "Halfway: 45-day mock",
+      "description": "First full IELTS-style mock in Exam Mode"
+    },
+    {
+      "id": "MS-05",
+      "name": "Band 7 target readiness",
+      "description": "Two consecutive mocks at the learner's own Band 7 estimate (educational estimate only)"
+    }
+  ]
+}

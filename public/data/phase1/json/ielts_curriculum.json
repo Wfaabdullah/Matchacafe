@@ -1,0 +1,81 @@
+{
+  "format": [
+    {
+      "component": "Listening",
+      "structure": "4 parts, 40 items, ~30 min + 10 min transfer (paper)",
+      "notes": "Part 1 conversation (social), Part 2 monologue (social), Part 3 conversation up to 4 speakers (educational), Part 4 monologue (academic). Recording played once."
+    },
+    {
+      "component": "Academic Reading",
+      "structure": "3 sections, 40 items, 60 min",
+      "notes": "Texts from journals, books, magazines, newspapers; at least one with detailed logical argument."
+    },
+    {
+      "component": "Academic Writing",
+      "structure": "2 tasks, 60 min",
+      "notes": "Task 1: >= 150 words (~20 min): describe graph/table/chart/diagram/map/process. Task 2: >= 250 words (~40 min): essay; counts twice as much as Task 1."
+    },
+    {
+      "component": "General Training Reading / Writing",
+      "structure": "Reading 3 sections 40 items 60 min; Writing 2 tasks 60 min",
+      "notes": "GT Writing Task 1 is a letter (details to be verified from official sources - SRC-001 covers Academic only)."
+    },
+    {
+      "component": "Speaking",
+      "structure": "3 parts, 11-14 min",
+      "notes": "Part 1 (4-5 min), Part 2 (1 min prep + 1-2 min talk), Part 3 (4-5 min)."
+    }
+  ],
+  "format_note": "Rows 1, 2, 3 and 5 were verified against the introduction of IELTS 19 Academic (SRC-001, printed pp.5-6). The General Training row is general knowledge and must be verified against official IELTS sources in Phase 2.",
+  "pathway_13_weeks": [
+    {
+      "weeks": "Week 1",
+      "focus": "Diagnostic and Foundations",
+      "activities": "Placement test; IELTS format tour; sentence structure and tense checkpoints; vocabulary system setup",
+      "content_domains": "G1-G2, W1, S1 overview, R1/L1 basics"
+    },
+    {
+      "weeks": "Weeks 2-3",
+      "focus": "Accuracy Base",
+      "activities": "Tenses, passive, modals, conditionals; paragraph writing; skimming/scanning; note-taking",
+      "content_domains": "G2-G3, W1, R1, L1"
+    },
+    {
+      "weeks": "Weeks 4-5",
+      "focus": "Task 1 Block",
+      "activities": "Line/bar/pie/table; overview paragraph; data language; Part 1 speaking",
+      "content_domains": "W2, G6 (Task 1), V2 (data language), S1"
+    },
+    {
+      "weeks": "Weeks 6-7",
+      "focus": "Task 2 Block 1",
+      "activities": "Question analysis; opinion and discussion essays; idea banks; Part 2 speaking",
+      "content_domains": "W3, G3-G4, S1"
+    },
+    {
+      "weeks": "Week 8",
+      "focus": "Mid-point Checkpoint",
+      "activities": "First full mock in Exam Mode; error analysis; plan adjustment",
+      "content_domains": "Test Room mocks"
+    },
+    {
+      "weeks": "Weeks 9-10",
+      "focus": "Task 2 Block 2 + Reading/Listening Types",
+      "activities": "Adv/disadv, problem-solution, two-part; TFNG, matching headings; map/plan labelling",
+      "content_domains": "W3, R2, L2, S1 Part 3"
+    },
+    {
+      "weeks": "Weeks 11-12",
+      "focus": "Band 7 Refinement",
+      "activities": "Complex grammar, hedging, collocations, lexical precision; Part 3 abstract discussion; maps/process/mixed charts",
+      "content_domains": "G4, V2, W2/W3, S4"
+    },
+    {
+      "weeks": "Week 13",
+      "focus": "Mock Weeks and Polish",
+      "activities": "Two full mocks; targeted revision; timing",
+      "content_domains": "Test Room mocks, 'Needs Review' items"
+    }
+  ],
+  "pathway_note": "This is a content-sequencing skeleton for the Study Plan, not a promise of a Band 7.0 outcome. It assumes the learner starts around B2 (upper-intermediate); the learner's real level is unknown until a diagnostic exists. Reaching IELTS 7.0 in ~90 days depends on starting level and study hours. IELTS 7.0-8.0 corresponds approximately to CEFR C1."
+}

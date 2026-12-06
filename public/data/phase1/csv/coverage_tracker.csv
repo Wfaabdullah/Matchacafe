@@ -1,0 +1,651 @@
+﻿content_id,domain,module,title,level_cefr,level_label,production_wave,source_candidates,mapping_confidence,audio_required,status_production,version
+GRAM-001,Grammar,G1 Foundation,Parts of Speech: Overview,A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-002,Grammar,G1 Foundation,"Sentence Structure: Subject, Verb, Object",A1,Beginner,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-003,Grammar,G1 Foundation,"Nouns: Types, Plurals and Possessives",A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-004,Grammar,G1 Foundation,Countable and Uncountable Nouns,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-005,Grammar,G1 Foundation,"Pronouns: Personal, Possessive, Reflexive, Relative Overview",A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-006,Grammar,G1 Foundation,Articles: a / an / the,A1,Beginner,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-007,Grammar,G1 Foundation,Zero Article and Advanced Article Use,B2,Upper Intermediate,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-008,Grammar,G1 Foundation,Determiners and Demonstratives,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-009,Grammar,G1 Foundation,"Adjectives: Types, Order and Position",A2,Beginner,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-010,Grammar,G1 Foundation,Adverbs: Types and Position,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+GRAM-011,Grammar,G1 Foundation,"Verbs: Main, Auxiliary and Modal Overview",A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-012,Grammar,G1 Foundation,Stative and Dynamic Verbs,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+GRAM-013,Grammar,G1 Foundation,"Prepositions of Time, Place and Movement",A2,Beginner,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-014,Grammar,G1 Foundation,Dependent Prepositions (adjective / verb / noun + preposition),B1-B2,Intermediate,B,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-015,Grammar,G1 Foundation,Conjunctions: Coordinating and Subordinating,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-016,Grammar,G1 Foundation,Subject-Verb Agreement,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+GRAM-017,Grammar,G1 Foundation,"Sentence Types: Simple, Compound, Complex",B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+GRAM-018,Grammar,G1 Foundation,"Numbers, Dates and Quantities",A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+GRAM-019,Grammar,G2 Tenses,Present Simple,A1,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-020,Grammar,G2 Tenses,Present Continuous,A1,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-021,Grammar,G2 Tenses,Present Simple vs Present Continuous,A2,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-022,Grammar,G2 Tenses,Past Simple,A1,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-023,Grammar,G2 Tenses,Past Continuous,A2,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-024,Grammar,G2 Tenses,Past Simple vs Past Continuous,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-025,Grammar,G2 Tenses,Present Perfect Simple,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-026,Grammar,G2 Tenses,Present Perfect Continuous,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-027,Grammar,G2 Tenses,Present Perfect vs Past Simple,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-028,Grammar,G2 Tenses,Past Perfect Simple,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-029,Grammar,G2 Tenses,Past Perfect Continuous,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-030,Grammar,G2 Tenses,"Future Forms: will, going to, Present Continuous, Present Simple",A2,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-031,Grammar,G2 Tenses,Future Continuous,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-032,Grammar,G2 Tenses,Future Perfect (Simple and Continuous),B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-033,Grammar,G2 Tenses,"Used to, Would and Be/Get Used To",B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-034,Grammar,G2 Tenses,Time Expressions and Sequencing,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-035,Grammar,G2 Tenses,Mixed Tenses in Narrative and Explanation,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-036,Grammar,G3 Intermediate Grammar,"Modal Verbs: Ability, Permission, Obligation, Advice",B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-037,Grammar,G3 Intermediate Grammar,Modal Verbs: Deduction and Speculation (Present and Past),B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-038,Grammar,G3 Intermediate Grammar,Conditionals: Zero and First,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-039,Grammar,G3 Intermediate Grammar,Conditionals: Second and Third,B1-B2,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-040,Grammar,G3 Intermediate Grammar,Mixed Conditionals,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-041,Grammar,G3 Intermediate Grammar,Passive Voice: Present and Past,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-042,Grammar,G3 Intermediate Grammar,Passive Voice: All Tenses and Modals,B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-043,Grammar,G3 Intermediate Grammar,Reported Speech: Statements,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-044,Grammar,G3 Intermediate Grammar,"Reported Speech: Questions, Commands and Reporting Verbs",B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-045,Grammar,G3 Intermediate Grammar,Relative Clauses: Defining and Non-defining,B1-B2,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-046,Grammar,G3 Intermediate Grammar,Gerunds and Infinitives,B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-047,Grammar,G3 Intermediate Grammar,"Verb Patterns with Change of Meaning (stop, remember, try, regret)",B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-048,Grammar,G3 Intermediate Grammar,Comparatives and Superlatives,A2,Beginner,A,,none_yet,FALSE,planned,0.0.0
+GRAM-049,Grammar,G3 Intermediate Grammar,"Advanced Comparison Structures (the more... the more, as... as, far/by far)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-050,Grammar,G3 Intermediate Grammar,Quantifiers,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-051,Grammar,G3 Intermediate Grammar,Question Formation and Question Tags,A2,Beginner,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-052,Grammar,G3 Intermediate Grammar,Indirect Questions,B1-B2,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-053,Grammar,G3 Intermediate Grammar,"Phrasal Verbs: Meaning, Separability, Patterns",B1-B2,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-054,Grammar,G3 Intermediate Grammar,Causative Structures (have / get something done),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-055,Grammar,G3 Intermediate Grammar,"So, Such, Too, Enough",B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-056,Grammar,G3 Intermediate Grammar,"Wishes, Regrets and Preferences (wish, if only, would rather)",B2,Upper Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-057,Grammar,G3 Intermediate Grammar,"Linking Words: Contrast, Reason, Result, Purpose",B1-B2,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-058,Grammar,G3 Intermediate Grammar,Word Formation: Prefixes and Suffixes,B1-B2,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-059,Grammar,G3 Intermediate Grammar,Participle Adjectives (-ed / -ing),B1,Intermediate,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-060,Grammar,G4 Advanced Grammar,Inversion after Negative and Limiting Adverbials,C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-061,Grammar,G4 Advanced Grammar,Cleft Sentences (It is... that / What... is),C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-062,Grammar,G4 Advanced Grammar,Subjunctive and Formal Alternatives,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-063,Grammar,G4 Advanced Grammar,Participle Clauses,C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-064,Grammar,G4 Advanced Grammar,Reduced Relative Clauses,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-065,Grammar,G4 Advanced Grammar,"Advanced Conditionals (inverted, implied, provided that, but for)",C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-066,Grammar,G4 Advanced Grammar,Complex Sentence Structures,C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-067,Grammar,G4 Advanced Grammar,Nominalisation,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-068,Grammar,G4 Advanced Grammar,Emphasis and Fronting,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-069,Grammar,G4 Advanced Grammar,Advanced Linking Devices and Discourse Markers,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-070,Grammar,G4 Advanced Grammar,"Advanced Clause Structures (noun clauses, adverbial clauses)",C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-071,Grammar,G4 Advanced Grammar,Formal and Academic Grammar,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-072,Grammar,G4 Advanced Grammar,Ellipsis and Substitution,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-073,Grammar,G4 Advanced Grammar,Hedging and Cautious Language,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-074,Grammar,G4 Advanced Grammar,Concession and Contrast Structures,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-075,Grammar,G4 Advanced Grammar,Parallelism and Balanced Structures,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-076,Grammar,G4 Advanced Grammar,Advanced Passives and Impersonal Structures (It is said that...),C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-077,Grammar,G4 Advanced Grammar,"Past Modals and Nuance (should have, needn't have, could have)",C1,Advanced,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-078,Grammar,G4 Advanced Grammar,Complex Noun Phrases: Pre- and Post-modification,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-079,Grammar,G4 Advanced Grammar,Advanced Word Formation,C1-C2,C1-C2,A,SRC-002,topic_match_unverified,FALSE,planned,0.0.0
+GRAM-080,Grammar,G5 Additional Areas,"Punctuation 1: Full Stops, Commas, Apostrophes",B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-081,Grammar,G5 Additional Areas,"Punctuation 2: Semicolons, Colons, Dashes, Brackets",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-082,Grammar,G5 Additional Areas,Capitalisation,A2,Beginner,A,,none_yet,FALSE,planned,0.0.0
+GRAM-083,Grammar,G5 Additional Areas,Sentence Fragments,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-084,Grammar,G5 Additional Areas,Run-on Sentences and Comma Splices,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-085,Grammar,G5 Additional Areas,"Common Grammar Errors: Learner Error Clinic (articles, prepositions, agreement)",B1-B2,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-086,Grammar,G5 Additional Areas,"Common Grammar Errors: Tense, Word Order and Sentence Structure",B1-B2,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-087,Grammar,G5 Additional Areas,Formal vs Informal Grammar,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-088,Grammar,G5 Additional Areas,Spoken vs Written Grammar,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-089,Grammar,G5 Additional Areas,Word Order and Adverb Placement,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-090,Grammar,G5 Additional Areas,"Reference and Substitution Words (this, that, such, the former)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-091,Grammar,G6 Grammar for IELTS Skills,"Grammar for Task 1: Describing Trends, Comparisons and Proportions",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-092,Grammar,G6 Grammar for IELTS Skills,"Grammar for Task 1: Maps and Processes (past, present, passive)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-093,Grammar,G6 Grammar for IELTS Skills,"Grammar for Task 2: Opinion, Concession and Evaluation Structures",B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-094,Grammar,G6 Grammar for IELTS Skills,Grammar for Task 2: Complex Sentences that Stay Accurate,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+GRAM-095,Grammar,G6 Grammar for IELTS Skills,"Grammar for Speaking: Hypotheticals, Past Experience, Future Plans",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+GRAM-096,Grammar,G6 Grammar for IELTS Skills,Grammatical Range and Accuracy: What Band 7 Looks Like,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+PRON-001,Pronunciation,P1 IPA and Sound System,Introduction to the International Phonetic Alphabet (IPA),A1,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-002,Pronunciation,P1 IPA and Sound System,Reading a Dictionary Pronunciation Entry,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-003,Pronunciation,P2 Vowels,Short Vowels /ɪ e æ ʌ ɒ ʊ ə/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-004,Pronunciation,P2 Vowels,Long Vowels /iː ɑː ɔː uː ɜː/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-005,Pronunciation,P2 Vowels,Diphthongs /eɪ aɪ ɔɪ əʊ aʊ ɪə eə ʊə/,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-006,Pronunciation,P2 Vowels,The Schwa /ə/ and Unstressed Vowels,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-007,Pronunciation,P2 Vowels,"Vowel Minimal Pairs (ship/sheep, bed/bad, cut/cart, etc.)",B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-008,Pronunciation,P3 Consonants,Plosives /p b t d k g/ and Aspiration,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-009,Pronunciation,P3 Consonants,Fricatives /f v s z ʃ ʒ h/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-010,Pronunciation,P3 Consonants,The TH Sounds /θ/ and /ð/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-011,Pronunciation,P3 Consonants,Affricates /tʃ/ and /dʒ/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-012,Pronunciation,P3 Consonants,Nasals /m n ŋ/,A2,Beginner,A,,none_yet,TRUE,planned,0.0.0
+PRON-013,Pronunciation,P3 Consonants,Approximants /l r w j/,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-014,Pronunciation,P3 Consonants,Voiced and Voiceless Consonants,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-015,Pronunciation,P3 Consonants,"Consonant Minimal Pairs (p/b, f/v, s/z, l/r, etc.)",B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-016,Pronunciation,P3 Consonants,Difficult Sound Combinations and Consonant Clusters,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-017,Pronunciation,P4 Word-level Pronunciation,Syllables and Syllable Structure,A2,Beginner,B,,none_yet,TRUE,planned,0.0.0
+PRON-018,Pronunciation,P4 Word-level Pronunciation,Word Stress: Rules and Patterns,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-019,Pronunciation,P4 Word-level Pronunciation,"Word Stress: Suffixes, Compounds and Stress Shift",B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-020,Pronunciation,P4 Word-level Pronunciation,Silent Letters,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-021,Pronunciation,P4 Word-level Pronunciation,Regular Endings: -ed and -s / -es,A2,Beginner,B,,none_yet,TRUE,planned,0.0.0
+PRON-022,Pronunciation,P4 Word-level Pronunciation,Spelling-to-Sound Patterns,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-023,Pronunciation,P5 Connected Speech,Linking: Consonant to Vowel,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-024,Pronunciation,P5 Connected Speech,Linking: Vowel to Vowel (intrusive /j/ /w/ /r/),B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-025,Pronunciation,P5 Connected Speech,Weak Forms of Function Words,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-026,Pronunciation,P5 Connected Speech,Reduction in Fast Speech,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-027,Pronunciation,P5 Connected Speech,Elision,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-028,Pronunciation,P5 Connected Speech,Assimilation,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-029,Pronunciation,P5 Connected Speech,Contractions and Their Spoken Forms,A2,Beginner,B,,none_yet,TRUE,planned,0.0.0
+PRON-030,Pronunciation,"P6 Rhythm, Stress and Intonation",Sentence Stress,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-031,Pronunciation,"P6 Rhythm, Stress and Intonation",Natural Speech Rhythm (stress-timed English),B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-032,Pronunciation,"P6 Rhythm, Stress and Intonation","Thought Groups, Pausing and Chunking",B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-033,Pronunciation,"P6 Rhythm, Stress and Intonation",Intonation: Falling and Rising Patterns,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-034,Pronunciation,"P6 Rhythm, Stress and Intonation","Intonation: Questions, Lists, Uncertainty and Attitude",B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-035,Pronunciation,"P6 Rhythm, Stress and Intonation",Contrastive and Emphatic Stress,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+PRON-036,Pronunciation,P7 Varieties and Professional Use,British and American Pronunciation Differences,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-037,Pronunciation,P7 Varieties and Professional Use,Understanding Different Accents (listening-focused),B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-038,Pronunciation,P7 Varieties and Professional Use,Pronunciation for IELTS Speaking: What Examiners Listen For,B2-C1,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-039,Pronunciation,P7 Varieties and Professional Use,Pronunciation for Presentations and Meetings,C1,Advanced,B,,none_yet,TRUE,planned,0.0.0
+PRON-040,Pronunciation,P7 Varieties and Professional Use,"Pronouncing Numbers, Names, Acronyms and Dates",B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+PRON-041,Pronunciation,P7 Varieties and Professional Use,Pronouncing Academic and Business Vocabulary,C1,Advanced,B,,none_yet,TRUE,planned,0.0.0
+PRON-042,Pronunciation,P7 Varieties and Professional Use,Shadowing and Self-Recording Practice Methods,B1,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+WRIT-001,Writing,W1 Writing Foundations,Sentence Construction,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-002,Writing,W1 Writing Foundations,Sentence Variety and Combining,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-003,Writing,W1 Writing Foundations,Paragraph Development,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-004,Writing,W1 Writing Foundations,Topic Sentences,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-005,Writing,W1 Writing Foundations,Supporting Details and Examples,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-006,Writing,W1 Writing Foundations,Coherence: Logical Flow of Ideas,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-007,Writing,W1 Writing Foundations,"Cohesion: Linking, Reference and Substitution",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-008,Writing,W1 Writing Foundations,Punctuation for Writers,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-009,Writing,W1 Writing Foundations,Paraphrasing,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-010,Writing,W1 Writing Foundations,Summarising,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-011,Writing,W1 Writing Foundations,Argument Development,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-012,Writing,W1 Writing Foundations,Planning Under Time Pressure,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-013,Writing,W1 Writing Foundations,Editing and Proofreading Your Own Writing,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-014,Writing,W1 Writing Foundations,Avoiding Memorised Templates and Repetition,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-015,Writing,W2 IELTS Academic Task 1,"Task 1 Overview: Criteria, Structure, Timing",B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+WRIT-016,Writing,W2 IELTS Academic Task 1,Writing the Overview Paragraph,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-017,Writing,W2 IELTS Academic Task 1,Selecting and Grouping Key Features,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-018,Writing,W2 IELTS Academic Task 1,"Data Language: Trends, Comparisons, Proportions",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-019,Writing,W2 IELTS Academic Task 1,Line Graphs,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-020,Writing,W2 IELTS Academic Task 1,Bar Charts,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-021,Writing,W2 IELTS Academic Task 1,Pie Charts,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-022,Writing,W2 IELTS Academic Task 1,Tables,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-023,Writing,W2 IELTS Academic Task 1,Maps,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-024,Writing,W2 IELTS Academic Task 1,Process Diagrams,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-025,Writing,W2 IELTS Academic Task 1,Mixed Charts,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WRIT-026,Writing,W3 IELTS Academic Task 2,"Task 2 Overview: Criteria, Structure, Timing",B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+WRIT-027,Writing,W3 IELTS Academic Task 2,Analysing the Question and Question Types,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-028,Writing,W3 IELTS Academic Task 2,Introductions and Position Statements,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-029,Writing,W3 IELTS Academic Task 2,"Body Paragraphs: Idea, Explanation, Example",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-030,Writing,W3 IELTS Academic Task 2,Conclusions,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-031,Writing,W3 IELTS Academic Task 2,Opinion Essays,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-032,Writing,W3 IELTS Academic Task 2,Discussion Essays,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-033,Writing,W3 IELTS Academic Task 2,Advantages and Disadvantages Essays,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-034,Writing,W3 IELTS Academic Task 2,Problem and Solution Essays,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-035,Writing,W3 IELTS Academic Task 2,Two-Part Question Essays,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-036,Writing,W3 IELTS Academic Task 2,Generating Ideas Quickly: Idea Banks by Topic,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+WRIT-037,Writing,W3 IELTS Academic Task 2,Task Response: Addressing Every Part of the Question,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WRIT-038,Writing,W3 IELTS Academic Task 2,From Band 6 to Band 7: Common Weaknesses and Fixes,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WRIT-039,Writing,W4 IELTS General Training Letters,General Training Letters: Overview and Bullet-Point Coverage,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-040,Writing,W4 IELTS General Training Letters,Formal Letters,B1-B2,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-041,Writing,W4 IELTS General Training Letters,Semi-Formal Letters,B1-B2,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-042,Writing,W4 IELTS General Training Letters,Informal Letters,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-043,Writing,W4 IELTS General Training Letters,"Tone, Register and Letter Conventions",B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-044,Writing,W5 Professional Writing,Business Emails,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-045,Writing,W5 Professional Writing,"Email Tone, Politeness and Directness",B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-046,Writing,W5 Professional Writing,Formal Correspondence,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-047,Writing,W5 Professional Writing,Reports,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WRIT-048,Writing,W5 Professional Writing,Proposals,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WRIT-049,Writing,W5 Professional Writing,Meeting Summaries and Minutes,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-050,Writing,W5 Professional Writing,"Professional Messages (chat, Teams/Slack style)",B1-B2,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WRIT-051,Writing,W5 Professional Writing,"Workplace Documentation (handovers, SOPs, status updates)",C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WRIT-052,Writing,W6 Advanced Academic Writing,Academic Arguments,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-053,Writing,W6 Advanced Academic Writing,Critical Analysis,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-054,Writing,W6 Advanced Academic Writing,Evidence-Based Writing and Referencing,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-055,Writing,W6 Advanced Academic Writing,Comparing and Contrasting,B2-C1,Upper Intermediate,C,,none_yet,FALSE,planned,0.0.0
+WRIT-056,Writing,W6 Advanced Academic Writing,Cause and Effect,B2-C1,Upper Intermediate,C,,none_yet,FALSE,planned,0.0.0
+WRIT-057,Writing,W6 Advanced Academic Writing,Evaluating Arguments,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-058,Writing,W6 Advanced Academic Writing,Academic Tone and Register,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-059,Writing,W6 Advanced Academic Writing,Research-Based Discussion,C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+WRIT-060,Writing,W6 Advanced Academic Writing,"Stance, Hedging and Boosting in Academic Writing",C1,Advanced,C,,none_yet,FALSE,planned,0.0.0
+SPEAK-001,Speaking,S1 IELTS Speaking,"IELTS Speaking Overview: Format, Criteria, Timing",B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+SPEAK-002,Speaking,S1 IELTS Speaking,Part 1: Answering Familiar-Topic Questions Naturally,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-003,Speaking,S1 IELTS Speaking,"Part 2: Structuring a Long Turn (1 minute prep, 1-2 minutes talk)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-004,Speaking,S1 IELTS Speaking,Part 2: Describing a Person,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-005,Speaking,S1 IELTS Speaking,Part 2: Describing a Place,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-006,Speaking,S1 IELTS Speaking,Part 2: Describing an Object or Possession,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-007,Speaking,S1 IELTS Speaking,Part 2: Describing an Event or Experience,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-008,Speaking,S1 IELTS Speaking,"Part 2: Describing an Activity, Skill or Habit",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-009,Speaking,S1 IELTS Speaking,"Part 2: Describing Media (book, film, programme, website)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-010,Speaking,S1 IELTS Speaking,"Part 2: Describing a Decision, Change or Achievement",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-011,Speaking,S1 IELTS Speaking,Part 3: Discussing Abstract Ideas,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-012,Speaking,S1 IELTS Speaking,"Part 3: Comparing Past, Present and Future",C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-013,Speaking,S1 IELTS Speaking,"Part 3: Causes, Consequences and Solutions",C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-014,Speaking,S1 IELTS Speaking,Part 3: Speculating and Evaluating,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-015,Speaking,S2 Everyday Conversations,Introductions and Greetings,A1,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-016,Speaking,S2 Everyday Conversations,Meeting People and Small Talk,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-017,Speaking,S2 Everyday Conversations,Asking Questions,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-018,Speaking,S2 Everyday Conversations,Shopping,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-019,Speaking,S2 Everyday Conversations,Restaurants and Cafes,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-020,Speaking,S2 Everyday Conversations,Travel Planning and Transport,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-021,Speaking,S2 Everyday Conversations,Airports,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-022,Speaking,S2 Everyday Conversations,Hotels and Accommodation,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-023,Speaking,S2 Everyday Conversations,Asking For and Giving Directions,A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-024,Speaking,S2 Everyday Conversations,Telephone Conversations,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-025,Speaking,S2 Everyday Conversations,Expressing Opinions,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-026,Speaking,S2 Everyday Conversations,Agreeing and Disagreeing,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-027,Speaking,S2 Everyday Conversations,Making Requests and Offers,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-028,Speaking,S2 Everyday Conversations,Giving Advice and Suggestions,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-029,Speaking,S2 Everyday Conversations,Explaining Problems and Making Complaints,B1-B2,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-030,Speaking,S2 Everyday Conversations,"Social Discussions: Plans, News and Current Events",B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-031,Speaking,S2 Everyday Conversations,Health and Doctor Visits,B1,Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-032,Speaking,S2 Everyday Conversations,"Banking, Services and Bureaucracy",B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-033,Speaking,S3 Professional and Business Conversations,Job Interviews: Common Questions and Strong Answers,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-034,Speaking,S3 Professional and Business Conversations,Introducing Yourself Professionally,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-035,Speaking,S3 Professional and Business Conversations,Workplace Communication: Colleagues and Daily Tasks,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-036,Speaking,S3 Professional and Business Conversations,"Business Meetings: Contributing, Interrupting, Clarifying",B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-037,Speaking,S3 Professional and Business Conversations,"Presentations: Opening, Structuring, Closing",C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-038,Speaking,S3 Professional and Business Conversations,Presentations: Handling Questions,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-039,Speaking,S3 Professional and Business Conversations,Negotiations,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-040,Speaking,S3 Professional and Business Conversations,Discussing Financial Results,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-041,Speaking,S3 Professional and Business Conversations,Explaining Data and Charts Aloud,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-042,Speaking,S3 Professional and Business Conversations,Discussing Budgets and Costs,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-043,Speaking,S3 Professional and Business Conversations,Giving Recommendations,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-044,Speaking,S3 Professional and Business Conversations,Communicating with Managers,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-045,Speaking,S3 Professional and Business Conversations,Communicating with Clients,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-046,Speaking,S3 Professional and Business Conversations,Team Collaboration and Stand-ups,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-047,Speaking,S3 Professional and Business Conversations,Problem Solving and Escalation,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-048,Speaking,S3 Professional and Business Conversations,Networking and Professional Small Talk,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+SPEAK-049,Speaking,S4 Discussion and Critical Thinking,Expressing and Supporting Opinions,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-050,Speaking,S4 Discussion and Critical Thinking,Supporting Arguments with Evidence and Examples,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-051,Speaking,S4 Discussion and Critical Thinking,Challenging Ideas Politely,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-052,Speaking,S4 Discussion and Critical Thinking,Comparing Options and Weighing Trade-offs,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-053,Speaking,S4 Discussion and Critical Thinking,Explaining Causes,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-054,Speaking,S4 Discussion and Critical Thinking,Discussing Consequences,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-055,Speaking,S4 Discussion and Critical Thinking,Hypothetical Situations,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-056,Speaking,S4 Discussion and Critical Thinking,"Abstract Topics: Values, Progress, Responsibility",C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-057,Speaking,S5 Speaking Skills and Fluency Strategies,"Extending Answers: Reason, Example, Comparison",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-058,Speaking,S5 Speaking Skills and Fluency Strategies,Natural Fillers and Discourse Markers (and when not to overuse them),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-059,Speaking,S5 Speaking Skills and Fluency Strategies,Paraphrasing on the Fly When You Forget a Word,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-060,Speaking,S5 Speaking Skills and Fluency Strategies,Self-Correction and Recovering from Mistakes,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-061,Speaking,S5 Speaking Skills and Fluency Strategies,Hedging and Softening Opinions in Speech,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-062,Speaking,S5 Speaking Skills and Fluency Strategies,"Reusable Sentence Frames (adaptable, not memorised answers)",B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-063,Speaking,S5 Speaking Skills and Fluency Strategies,Handling Unfamiliar Topics,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPEAK-064,Speaking,S5 Speaking Skills and Fluency Strategies,"Building Fluency: Shadowing, Timed Talks, Recording Yourself",B1-B2,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-001,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Work (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-002,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Studies (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-003,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Hometown (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-004,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Home and Accommodation (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-005,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Family (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-006,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Friends (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-007,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Daily Routine (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-008,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Free Time (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-009,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Hobbies (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-010,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Food and Cooking (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-011,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Weather (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-012,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Technology (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-013,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Transport (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-014,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Shopping (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-015,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Clothes (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-016,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Music (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-017,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Reading (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-018,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Sport and Exercise (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-019,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Holidays and Travel (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-020,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Social Media (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-021,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Neighbours (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-022,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Celebrations and Festivals (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-023,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Health (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-024,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Money (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-025,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Photographs (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-026,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Languages (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-027,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Colours (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-028,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Time Management (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-029,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Sleep (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT1-030,Speaking Topic Bank,S6 IELTS Part 1 Theme Bank,Gifts (Part 1 theme),B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-001,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Education (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-002,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Work and Careers (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-003,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Technology and AI (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-004,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Environment (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-005,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Society and Community (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-006,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Media and Advertising (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-007,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Culture and Tradition (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-008,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Health and Lifestyle (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-009,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Travel and Tourism (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-010,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Money and Consumption (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-011,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Family and Generations (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+SPKT3-012,Speaking Topic Bank,S7 IELTS Part 3 Theme Bank,Government and Public Services (Part 3 discussion theme),C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+VOCS-001,Vocabulary,V1 Themed Everyday and Social Vocabulary,Study and Academic Life (VIU units 1-2),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-002,Vocabulary,V1 Themed Everyday and Social Vocabulary,Applying for Jobs and Interviews (VIU units 3-4),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-003,Vocabulary,V1 Themed Everyday and Social Vocabulary,"Workplace: Colleagues, Routines, Satisfaction, Careers (VIU units 5-7)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-004,Vocabulary,V1 Themed Everyday and Social Vocabulary,"People: Qualities, Appearance, Personality (VIU units 8-10)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-005,Vocabulary,V1 Themed Everyday and Social Vocabulary,"Relationships, Emotions and Reactions (VIU units 11-15)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-006,Vocabulary,V1 Themed Everyday and Social Vocabulary,"Leisure, Fashion, Home, Socialising (VIU units 16-19)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-007,Vocabulary,V1 Themed Everyday and Social Vocabulary,"Arts, Books and Entertainment (VIU units 20-22)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-008,Vocabulary,V1 Themed Everyday and Social Vocabulary,Food and Eating Out (VIU units 23-24),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-009,Vocabulary,V1 Themed Everyday and Social Vocabulary,"Travel, Transport and Tourism (VIU units 25-27)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-010,Vocabulary,V2 IELTS and Academic Topic Vocabulary,"Environment, Weather and Nature (VIU units 28-33)",C1,Advanced,A,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-011,Vocabulary,V2 IELTS and Academic Topic Vocabulary,"Society, Law, Politics and Beliefs (VIU units 34-44)",C1,Advanced,A,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-012,Vocabulary,"V3 Business, Finance and Workplace",Economy and Personal Finance (VIU units 45-46),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-013,Vocabulary,V2 IELTS and Academic Topic Vocabulary,"Media, Advertising and News (VIU units 47-50)",C1,Advanced,A,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-014,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Health and Medicine (VIU units 51-54),C1,Advanced,A,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-015,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Technology and Industry (VIU units 55-58),C1,Advanced,A,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-016,Vocabulary,V4 Language Functions and Academic Style,"Abstract Concepts: Space, Time, Cause, Comparison, Number (VIU units 59-71)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-017,Vocabulary,V4 Language Functions and Academic Style,"Functional Language: Permission, Complaints, Apologies, Praise, Agreement (VIU units 72-78)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-018,Vocabulary,V4 Language Functions and Academic Style,Academic Writing and Style Vocabulary (VIU units 79-84),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-019,Vocabulary,V4 Language Functions and Academic Style,"Register, Variation and Headlines (VIU units 97-101)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-020,Vocabulary,V5 Language System and Word Knowledge,Everyday Core Vocabulary (A1-B1 gaps; no source yet),A2,Beginner,B,,none_yet,FALSE,planned,0.0.0
+VOCS-021,Vocabulary,V5 Language System and Word Knowledge,Word Families,B2,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-022,Vocabulary,V5 Language System and Word Knowledge,Word Formation: Prefixes (VIU unit 86),B2,Upper Intermediate,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-023,Vocabulary,V5 Language System and Word Knowledge,Word Formation: Suffixes and Word-Building (VIU units 87-88),B2,Upper Intermediate,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-024,Vocabulary,V5 Language System and Word Knowledge,Abbreviations and Acronyms (VIU unit 85),B2,Upper Intermediate,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-025,Vocabulary,V5 Language System and Word Knowledge,Synonyms and Antonyms: Choosing the Precise Word,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-026,Vocabulary,V5 Language System and Word Knowledge,Easily Confused Words (VIU unit 90),B2,Upper Intermediate,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-027,Vocabulary,V5 Language System and Word Knowledge,Words with Many Meanings (VIU unit 91),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-028,Vocabulary,V5 Language System and Word Knowledge,"Collocations: Verb + Noun, Adjective + Noun, Adverb + Adjective (VIU unit 92)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-029,Vocabulary,V5 Language System and Word Knowledge,Phrasal Verbs (VIU unit 95 + original development),B2-C1,Upper Intermediate,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-030,Vocabulary,V5 Language System and Word Knowledge,Idioms and Fixed Expressions (VIU unit 94),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-031,Vocabulary,V5 Language System and Word Knowledge,"Connotation and Metaphor (VIU units 93, 96)",C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-032,Vocabulary,V5 Language System and Word Knowledge,Formal Expressions and Register Pairs (basic vs precise),C1,Advanced,B,SRC-005,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-033,Vocabulary,V5 Language System and Word Knowledge,C2-Level Vocabulary Tiers (selected from the C2 word list),C2,Advanced,B,SRC-003,topic_match_unverified,FALSE,planned,0.0.0
+VOCS-034,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Academic Core Vocabulary (research needed: academic word lists),B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-035,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Academic Collocations for Essays,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+VOCS-036,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Task 1 Data and Trend Vocabulary,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-037,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Linking and Signposting Vocabulary,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-038,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Education Vocabulary (IELTS topic),B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-039,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Technology and Artificial Intelligence Vocabulary,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-040,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Science and Research Vocabulary,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+VOCS-041,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Psychology and Human Behaviour Vocabulary,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+VOCS-042,Vocabulary,V2 IELTS and Academic Topic Vocabulary,Urban Development and Transport Vocabulary,B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-043,Vocabulary,V2 IELTS and Academic Topic Vocabulary,"Globalisation, Culture and Society Vocabulary",B2-C1,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+VOCS-044,Vocabulary,"V3 Business, Finance and Workplace","Business Core: Companies, Strategy, Operations",B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-045,Vocabulary,"V3 Business, Finance and Workplace",Finance and Accounting Vocabulary,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+VOCS-046,Vocabulary,"V3 Business, Finance and Workplace",Economics Vocabulary,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+VOCS-047,Vocabulary,"V3 Business, Finance and Workplace",Marketing and Consumer Behaviour Vocabulary,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-048,Vocabulary,"V3 Business, Finance and Workplace",Management and Leadership Vocabulary,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+VOCS-049,Vocabulary,"V3 Business, Finance and Workplace",HR and Employment Vocabulary,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-050,Vocabulary,"V3 Business, Finance and Workplace","Meetings, Negotiation and Presentation Vocabulary",C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+VOCS-051,Vocabulary,"V3 Business, Finance and Workplace",Project Management and Workplace Technology Vocabulary,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+VOCS-052,Vocabulary,"V3 Business, Finance and Workplace",Business Idioms and Phrasal Verbs,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+READ-001,Reading,R1 Reading Skills,Skimming,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-002,Reading,R1 Reading Skills,Scanning,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-003,Reading,R1 Reading Skills,Identifying Main Ideas,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-004,Reading,R1 Reading Skills,Identifying Supporting Details,B1,Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-005,Reading,R1 Reading Skills,Understanding Context,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-006,Reading,R1 Reading Skills,Vocabulary in Context,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-007,Reading,R1 Reading Skills,Inference,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-008,Reading,R1 Reading Skills,Recognising the Writer's Opinion,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+READ-009,Reading,R1 Reading Skills,Identifying Tone,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+READ-010,Reading,R1 Reading Skills,Understanding Reference Words,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-011,Reading,R1 Reading Skills,Distinguishing Facts from Opinions,B2,Upper Intermediate,A,,none_yet,FALSE,planned,0.0.0
+READ-012,Reading,R1 Reading Skills,Understanding Complex Passages,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+READ-013,Reading,R2 IELTS Reading Question-Type Strategies,Multiple Choice,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-014,Reading,R2 IELTS Reading Question-Type Strategies,True / False / Not Given,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-015,Reading,R2 IELTS Reading Question-Type Strategies,Yes / No / Not Given (writer's views),C1,Advanced,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-016,Reading,R2 IELTS Reading Question-Type Strategies,Matching Headings,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-017,Reading,R2 IELTS Reading Question-Type Strategies,Matching Information,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-018,Reading,R2 IELTS Reading Question-Type Strategies,Matching Features,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-019,Reading,R2 IELTS Reading Question-Type Strategies,Matching Sentence Endings,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-020,Reading,R2 IELTS Reading Question-Type Strategies,Sentence Completion,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-021,Reading,R2 IELTS Reading Question-Type Strategies,Summary / Note / Table / Flow-chart Completion,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-022,Reading,R2 IELTS Reading Question-Type Strategies,Diagram-Label Completion,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-023,Reading,R2 IELTS Reading Question-Type Strategies,Short-Answer Questions,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,FALSE,planned,0.0.0
+READ-024,Reading,R2 IELTS Reading Question-Type Strategies,Time Management Across 3 Passages,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+READ-025,Reading,R3 Original Passage Banks,Passage Bank: Science and Technology,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-026,Reading,R3 Original Passage Banks,Passage Bank: Environment,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-027,Reading,R3 Original Passage Banks,Passage Bank: Society and Culture,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-028,Reading,R3 Original Passage Banks,Passage Bank: Business and Economics,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-029,Reading,R3 Original Passage Banks,Passage Bank: Health and Psychology,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-030,Reading,R3 Original Passage Banks,Passage Bank: History and Education,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+READ-031,Reading,R3 Original Passage Banks,Passage Bank: Workplace and Professional Texts,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+LIST-001,Listening,L1 Listening Skills,Identifying Main Ideas,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-002,Listening,L1 Listening Skills,Listening for Specific Information,B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-003,Listening,L1 Listening Skills,Recognising Paraphrases,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-004,Listening,L1 Listening Skills,Note-Taking,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-005,Listening,L1 Listening Skills,Understanding Different Accents,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-006,Listening,L1 Listening Skills,Identifying Speaker Attitudes,C1,Advanced,A,,none_yet,TRUE,planned,0.0.0
+LIST-007,Listening,L1 Listening Skills,"Recognising Numbers, Dates and Names",B1,Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-008,Listening,L1 Listening Skills,Following Long Discussions and Lectures,C1,Advanced,A,,none_yet,TRUE,planned,0.0.0
+LIST-009,Listening,L1 Listening Skills,Spelling and Word-Limit Rules in Answers,B2,Upper Intermediate,A,,none_yet,TRUE,planned,0.0.0
+LIST-010,Listening,L2 IELTS Listening Question-Type Strategies,"Form, Note, Table and Flow-chart Completion",B2,Upper Intermediate,A,SRC-001,topic_match_unverified,TRUE,planned,0.0.0
+LIST-011,Listening,L2 IELTS Listening Question-Type Strategies,Multiple Choice and Matching,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,TRUE,planned,0.0.0
+LIST-012,Listening,L2 IELTS Listening Question-Type Strategies,"Plan, Map and Diagram Labelling",B2,Upper Intermediate,A,SRC-001,topic_match_unverified,TRUE,planned,0.0.0
+LIST-013,Listening,L2 IELTS Listening Question-Type Strategies,Sentence and Summary Completion; Short Answers,B2,Upper Intermediate,A,SRC-001,topic_match_unverified,TRUE,planned,0.0.0
+LIST-014,Listening,L3 Original Script Banks (audio required),Section 1 Practice: Everyday Conversations,B1-B2,Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-015,Listening,L3 Original Script Banks (audio required),Section 2 Practice: Social Monologues and Announcements,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-016,Listening,L3 Original Script Banks (audio required),Section 3 Practice: Academic Discussions,B2-C1,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-017,Listening,L3 Original Script Banks (audio required),Section 4 Practice: Academic Lectures,C1,Advanced,B,,none_yet,TRUE,planned,0.0.0
+LIST-018,Listening,L3 Original Script Banks (audio required),Business Discussions and Presentations,B2-C1,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-019,Listening,L3 Original Script Banks (audio required),Interviews,B2,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-020,Listening,L3 Original Script Banks (audio required),News and Reports,B2-C1,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+LIST-021,Listening,L3 Original Script Banks (audio required),Educational Talks,B2-C1,Upper Intermediate,B,,none_yet,TRUE,planned,0.0.0
+WMA-001,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Education,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-002,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Education,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-003,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Education,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-004,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Education,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-005,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Education,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-006,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Technology,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-007,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Technology,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-008,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Technology,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-009,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Technology,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-010,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Technology,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-011,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Artificial Intelligence,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-012,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Artificial Intelligence,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-013,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Artificial Intelligence,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-014,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Artificial Intelligence,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-015,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Artificial Intelligence,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-016,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Environment,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-017,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Environment,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-018,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Environment,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-019,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Environment,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-020,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Environment,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-021,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Healthcare,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-022,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Healthcare,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-023,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Healthcare,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-024,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Healthcare,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-025,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Healthcare,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-026,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Business,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-027,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Business,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-028,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Business,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-029,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Business,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-030,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Business,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-031,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Finance,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-032,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Finance,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-033,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Finance,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-034,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Finance,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-035,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Finance,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-036,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Economics,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-037,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Economics,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-038,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Economics,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-039,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Economics,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-040,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Economics,C1+,IELTS Band 7+,A,,none_yet,FALSE,planned,0.0.0
+WMA-041,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Employment,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-042,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Employment,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-043,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Employment,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-044,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Employment,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-045,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Employment,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-046,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Leadership,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-047,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Leadership,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-048,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Leadership,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-049,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Leadership,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-050,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Leadership,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-051,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Society,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-052,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Society,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-053,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Society,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-054,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Society,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-055,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Society,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-056,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Culture,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-057,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Culture,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-058,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Culture,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-059,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Culture,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-060,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Culture,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-061,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Globalisation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-062,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Globalisation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-063,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Globalisation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-064,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Globalisation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-065,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Globalisation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-066,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Government,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-067,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Government,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-068,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Government,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-069,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Government,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-070,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Government,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-071,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Media,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-072,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Media,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-073,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Media,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-074,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Media,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-075,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Media,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-076,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Psychology,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-077,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Psychology,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-078,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Psychology,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-079,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Psychology,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-080,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Psychology,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-081,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Science,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-082,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Science,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-083,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Science,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-084,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Science,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-085,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Science,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-086,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Urban Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-087,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Urban Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-088,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Urban Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-089,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Urban Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-090,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Urban Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-091,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Transportation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-092,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Transportation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-093,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Transportation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-094,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Transportation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-095,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Transportation,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-096,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Consumer Behaviour,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-097,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Consumer Behaviour,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-098,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Consumer Behaviour,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-099,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Consumer Behaviour,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-100,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Consumer Behaviour,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-101,Model Answers,MA1 Task 2 Model Answers,Task 2 Opinion: Personal Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-102,Model Answers,MA1 Task 2 Model Answers,Task 2 Discussion: Personal Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-103,Model Answers,MA1 Task 2 Model Answers,Task 2 Advantages and Disadvantages: Personal Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-104,Model Answers,MA1 Task 2 Model Answers,Task 2 Problem and Solution: Personal Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-105,Model Answers,MA1 Task 2 Model Answers,Task 2 Two-Part Question: Personal Development,C1+,IELTS Band 7+,C,,none_yet,FALSE,planned,0.0.0
+WMA-106,Model Answers,MA2 Task 1 Model Answers,Task 1 Line Graph #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-107,Model Answers,MA2 Task 1 Model Answers,Task 1 Line Graph #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-108,Model Answers,MA2 Task 1 Model Answers,Task 1 Line Graph #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-109,Model Answers,MA2 Task 1 Model Answers,Task 1 Line Graph #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-110,Model Answers,MA2 Task 1 Model Answers,Task 1 Bar Chart #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-111,Model Answers,MA2 Task 1 Model Answers,Task 1 Bar Chart #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-112,Model Answers,MA2 Task 1 Model Answers,Task 1 Bar Chart #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-113,Model Answers,MA2 Task 1 Model Answers,Task 1 Bar Chart #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-114,Model Answers,MA2 Task 1 Model Answers,Task 1 Pie Chart #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-115,Model Answers,MA2 Task 1 Model Answers,Task 1 Pie Chart #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-116,Model Answers,MA2 Task 1 Model Answers,Task 1 Pie Chart #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-117,Model Answers,MA2 Task 1 Model Answers,Task 1 Pie Chart #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-118,Model Answers,MA2 Task 1 Model Answers,Task 1 Table #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-119,Model Answers,MA2 Task 1 Model Answers,Task 1 Table #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-120,Model Answers,MA2 Task 1 Model Answers,Task 1 Table #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-121,Model Answers,MA2 Task 1 Model Answers,Task 1 Table #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-122,Model Answers,MA2 Task 1 Model Answers,Task 1 Map #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-123,Model Answers,MA2 Task 1 Model Answers,Task 1 Map #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-124,Model Answers,MA2 Task 1 Model Answers,Task 1 Map #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-125,Model Answers,MA2 Task 1 Model Answers,Task 1 Map #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-126,Model Answers,MA2 Task 1 Model Answers,Task 1 Process Diagram #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-127,Model Answers,MA2 Task 1 Model Answers,Task 1 Process Diagram #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-128,Model Answers,MA2 Task 1 Model Answers,Task 1 Process Diagram #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-129,Model Answers,MA2 Task 1 Model Answers,Task 1 Process Diagram #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-130,Model Answers,MA2 Task 1 Model Answers,Task 1 Mixed Chart #1,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-131,Model Answers,MA2 Task 1 Model Answers,Task 1 Mixed Chart #2,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-132,Model Answers,MA2 Task 1 Model Answers,Task 1 Mixed Chart #3,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-133,Model Answers,MA2 Task 1 Model Answers,Task 1 Mixed Chart #4,C1,Advanced,A,,none_yet,FALSE,planned,0.0.0
+WMA-134,Model Answers,MA3 General Training Model Answers,GT Formal Letter #1,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-135,Model Answers,MA3 General Training Model Answers,GT Formal Letter #2,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-136,Model Answers,MA3 General Training Model Answers,GT Formal Letter #3,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-137,Model Answers,MA3 General Training Model Answers,GT Formal Letter #4,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-138,Model Answers,MA3 General Training Model Answers,GT Formal Letter #5,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-139,Model Answers,MA3 General Training Model Answers,GT Semi-Formal Letter #1,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-140,Model Answers,MA3 General Training Model Answers,GT Semi-Formal Letter #2,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-141,Model Answers,MA3 General Training Model Answers,GT Semi-Formal Letter #3,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-142,Model Answers,MA3 General Training Model Answers,GT Semi-Formal Letter #4,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-143,Model Answers,MA3 General Training Model Answers,GT Semi-Formal Letter #5,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-144,Model Answers,MA3 General Training Model Answers,GT Informal Letter #1,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-145,Model Answers,MA3 General Training Model Answers,GT Informal Letter #2,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-146,Model Answers,MA3 General Training Model Answers,GT Informal Letter #3,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-147,Model Answers,MA3 General Training Model Answers,GT Informal Letter #4,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-148,Model Answers,MA3 General Training Model Answers,GT Informal Letter #5,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+WMA-149,Model Answers,MA4 Professional Writing Models,Professional Business Email #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-150,Model Answers,MA4 Professional Writing Models,Professional Business Email #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-151,Model Answers,MA4 Professional Writing Models,Professional Formal Correspondence #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-152,Model Answers,MA4 Professional Writing Models,Professional Formal Correspondence #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-153,Model Answers,MA4 Professional Writing Models,Professional Report #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-154,Model Answers,MA4 Professional Writing Models,Professional Report #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-155,Model Answers,MA4 Professional Writing Models,Professional Proposal #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-156,Model Answers,MA4 Professional Writing Models,Professional Proposal #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-157,Model Answers,MA4 Professional Writing Models,Professional Meeting Summary #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-158,Model Answers,MA4 Professional Writing Models,Professional Meeting Summary #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-159,Model Answers,MA4 Professional Writing Models,Professional Professional Message #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-160,Model Answers,MA4 Professional Writing Models,Professional Professional Message #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-161,Model Answers,MA4 Professional Writing Models,Professional Workplace Document #1,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+WMA-162,Model Answers,MA4 Professional Writing Models,Professional Workplace Document #2,C1,Advanced,B,,none_yet,FALSE,planned,0.0.0
+TPC-001,Topic Wheel,TW Business,Business: Startups and Entrepreneurship,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-002,Topic Wheel,TW Business,Business: Remote Work,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-003,Topic Wheel,TW Business,Business: Corporate Ethics,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-004,Topic Wheel,TW Business,Business: Brand Strategy,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-005,Topic Wheel,TW Business,Business: Supply Chains,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-006,Topic Wheel,TW Finance,Finance: Personal Budgeting,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-007,Topic Wheel,TW Finance,Finance: Investing Basics,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-008,Topic Wheel,TW Finance,Finance: Inflation,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-009,Topic Wheel,TW Finance,Finance: Cryptocurrency and Digital Money,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-010,Topic Wheel,TW Finance,Finance: Banking and Credit,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-011,Topic Wheel,TW Economics,Economics: Supply and Demand,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-012,Topic Wheel,TW Economics,Economics: Unemployment,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-013,Topic Wheel,TW Economics,Economics: Global Trade,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-014,Topic Wheel,TW Economics,Economics: Inequality,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-015,Topic Wheel,TW Economics,Economics: The Gig Economy,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-016,Topic Wheel,TW Technology,Technology: Smartphones and Daily Life,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-017,Topic Wheel,TW Technology,Technology: Cybersecurity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-018,Topic Wheel,TW Technology,Technology: Automation and Jobs,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-019,Topic Wheel,TW Technology,Technology: Social Media,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-020,Topic Wheel,TW Technology,Technology: The Internet of Things,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-021,Topic Wheel,TW Artificial Intelligence,Artificial Intelligence: AI in Education,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-022,Topic Wheel,TW Artificial Intelligence,Artificial Intelligence: AI in Healthcare,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-023,Topic Wheel,TW Artificial Intelligence,Artificial Intelligence: Ethics of AI,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-024,Topic Wheel,TW Artificial Intelligence,Artificial Intelligence: AI and Creativity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-025,Topic Wheel,TW Artificial Intelligence,Artificial Intelligence: AI at Work,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-026,Topic Wheel,TW Science,Science: Space Exploration,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-027,Topic Wheel,TW Science,Science: Medical Breakthroughs,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-028,Topic Wheel,TW Science,Science: Renewable Energy Science,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-029,Topic Wheel,TW Science,Science: Genetics,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-030,Topic Wheel,TW Science,Science: How Scientists Verify Claims,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-031,Topic Wheel,TW Psychology,Psychology: Memory and Learning,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-032,Topic Wheel,TW Psychology,Psychology: Motivation and Habits,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-033,Topic Wheel,TW Psychology,Psychology: Stress and Wellbeing,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-034,Topic Wheel,TW Psychology,Psychology: Decision-Making Biases,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-035,Topic Wheel,TW Psychology,Psychology: Social Influence,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-036,Topic Wheel,TW Environment,Environment: Climate Change,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-037,Topic Wheel,TW Environment,Environment: Biodiversity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-038,Topic Wheel,TW Environment,Environment: Waste and Recycling,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-039,Topic Wheel,TW Environment,Environment: Sustainable Cities,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-040,Topic Wheel,TW Environment,Environment: Water and Food Security,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-041,Topic Wheel,TW Education,Education: Online Learning,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-042,Topic Wheel,TW Education,Education: University vs Vocational Training,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-043,Topic Wheel,TW Education,Education: Testing and Assessment,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-044,Topic Wheel,TW Education,Education: Lifelong Learning,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-045,Topic Wheel,TW Education,Education: Bilingual Education,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-046,Topic Wheel,TW Culture,Culture: Tradition vs Modernity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-047,Topic Wheel,TW Culture,Culture: Language and Identity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-048,Topic Wheel,TW Culture,Culture: Food Cultures,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-049,Topic Wheel,TW Culture,Culture: Festivals,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-050,Topic Wheel,TW Culture,Culture: Cultural Exchange,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-051,Topic Wheel,TW History,History: Industrial Revolution,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-052,Topic Wheel,TW History,History: Ancient Trade Routes,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-053,Topic Wheel,TW History,History: Scientific Revolutions,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-054,Topic Wheel,TW History,History: Migration Through History,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-055,Topic Wheel,TW History,History: The Printing Press,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-056,Topic Wheel,TW Health,Health: Mental Health,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-057,Topic Wheel,TW Health,Health: Nutrition and Diet,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-058,Topic Wheel,TW Health,Health: Public Health Policy,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-059,Topic Wheel,TW Health,Health: Sleep and Productivity,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-060,Topic Wheel,TW Health,Health: Ageing Populations,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-061,Topic Wheel,TW Society,Society: Urbanisation,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-062,Topic Wheel,TW Society,Society: Volunteering,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-063,Topic Wheel,TW Society,Society: Generational Change,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-064,Topic Wheel,TW Society,Society: Crime and Punishment,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-065,Topic Wheel,TW Society,Society: Social Media and Relationships,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-066,Topic Wheel,TW Globalisation,Globalisation: Global Brands,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-067,Topic Wheel,TW Globalisation,Globalisation: Migration,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-068,Topic Wheel,TW Globalisation,Globalisation: English as a Global Language,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-069,Topic Wheel,TW Globalisation,Globalisation: Outsourcing,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-070,Topic Wheel,TW Globalisation,Globalisation: Tourism and Local Cultures,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-071,Topic Wheel,TW Leadership,Leadership: Leading Remote Teams,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-072,Topic Wheel,TW Leadership,Leadership: Decision-Making Under Pressure,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-073,Topic Wheel,TW Leadership,Leadership: Emotional Intelligence,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-074,Topic Wheel,TW Leadership,Leadership: Giving Feedback,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-075,Topic Wheel,TW Leadership,Leadership: Leadership vs Management,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-076,Topic Wheel,TW Innovation,Innovation: Design Thinking,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-077,Topic Wheel,TW Innovation,Innovation: Inventions That Changed Life,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-078,Topic Wheel,TW Innovation,Innovation: Innovation in Small Business,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-079,Topic Wheel,TW Innovation,Innovation: Open Source,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0
+TPC-080,Topic Wheel,TW Innovation,Innovation: Failing Fast,B2-C1,Upper Intermediate,B,,none_yet,FALSE,planned,0.0.0

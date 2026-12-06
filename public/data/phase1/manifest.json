@@ -1,0 +1,94 @@
+{
+  "package_name": "MATCHA_CAFE_PHASE1_ARCHITECTURE",
+  "version": "0.1.0",
+  "generated": "2026-12-06",
+  "package_type": "architecture_and_planning",
+  "status": "awaiting_user_approval",
+  "content_inventory": {
+    "planned_index_entries": {
+      "Grammar": 96,
+      "Pronunciation": 42,
+      "Writing": 60,
+      "Speaking": 64,
+      "Speaking Topic Bank": 42,
+      "Vocabulary": 52,
+      "Reading": 31,
+      "Listening": 21,
+      "Model Answers": 162,
+      "Topic Wheel": 80
+    },
+    "planned_total": 650,
+    "test_categories": 5,
+    "test_subtypes": 31,
+    "reward_triggers": 16,
+    "sources_registered": 5
+  },
+  "production_status_counts": {
+    "planned": 650,
+    "researched": 0,
+    "developed": 0,
+    "reviewed": 0,
+    "ready_for_import": 0
+  },
+  "file_inventory": [
+    "csv/coverage_tracker.csv",
+    "csv/gaps.csv",
+    "csv/package_plan.csv",
+    "csv/source_register.csv",
+    "json/gamification_triggers.json",
+    "json/gaps_and_open_decisions.json",
+    "json/grammar_index.json",
+    "json/ielts_curriculum.json",
+    "json/listening_index.json",
+    "json/model_answer_slots.json",
+    "json/pronunciation_index.json",
+    "json/reading_index.json",
+    "json/roadmap.json",
+    "json/schemas.json",
+    "json/source_register.json",
+    "json/speaking_index.json",
+    "json/speaking_topic_bank.json",
+    "json/template_grammar_lesson_EMPTY.json",
+    "json/test_room_structure.json",
+    "json/topic_wheel.json",
+    "json/ui_section_map.json",
+    "json/vocabulary_index.json",
+    "json/writing_index.json",
+    "manifest.json",
+    "manifest.json",
+    "md/00_MATCHA_CAFE_Phase1_Blueprint.md",
+    "md/README_IMPORT_FOR_MANUS.md"
+  ],
+  "number_of_lessons": {
+    "developed": 0,
+    "planned_lessons_total": 314
+  },
+  "number_of_exercises": {
+    "developed": 0
+  },
+  "source_references": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005"
+  ],
+  "missing_elements": [
+    "Learner profile",
+    "Pronunciation",
+    "Audio for all listening/pronunciation",
+    "IELTS Writing assessment criteria",
+    "IELTS Speaking and Writing method sources",
+    "General Training IELTS",
+    "Foundation levels (A1-B1)",
+    "Business English",
+    "Academic vocabulary",
+    "Arabic quality",
+    "Grammar source quality",
+    "Pending OCR and page crosswalks",
+    "C1 Advanced format currency",
+    "Band-conversion tables",
+    "Gems / energy economy"
+  ],
+  "import_instructions": "See md/README_IMPORT_FOR_MANUS.md. This package defines structure only; do not publish index entries as lessons."
+}

@@ -1,0 +1,66 @@
+{
+  "derived_from": "attached mock-up image (Home + Test Room screens)",
+  "sections": [
+    {
+      "ui_section": "Home / My Room",
+      "ui_contents_seen": "Study Plan, Quick Practice, Topic Wheel, Test Room, My Library, Sticker Book buttons; daily quests; goal widget",
+      "content_domains": "Study plan data, daily quest definitions, topic wheel"
+    },
+    {
+      "ui_section": "My Goals",
+      "ui_contents_seen": "IELTS goal (Band 7.0+), progress, days left, plan and tracking",
+      "content_domains": "IELTS pathway (13-week skeleton), milestones, diagnostic"
+    },
+    {
+      "ui_section": "IELTS Academy (Band 7+)",
+      "ui_contents_seen": "IELTS-specific lessons, Task 1 / Task 2, question-type strategies, mocks",
+      "content_domains": "Writing W2/W3, Reading R2, Listening L2, Speaking S1, Test Room mocks"
+    },
+    {
+      "ui_section": "English Library (Grammar and More)",
+      "ui_contents_seen": "Grammar library, pronunciation, general writing foundations, reading skills",
+      "content_domains": "Grammar G1-G6, Pronunciation P1-P7, Writing W1/W6, Reading R1"
+    },
+    {
+      "ui_section": "Conversation Cafe (Speak Naturally)",
+      "ui_contents_seen": "Everyday and discussion dialogues, speaking skills",
+      "content_domains": "Speaking S2, S4, S5"
+    },
+    {
+      "ui_section": "Business English (Work and Finance)",
+      "ui_contents_seen": "Professional conversations, business writing, business vocabulary",
+      "content_domains": "Speaking S3, Writing W5, Vocabulary V3"
+    },
+    {
+      "ui_section": "Listening Lounge (Listen and Learn)",
+      "ui_contents_seen": "Listening skills, script banks, audio practice",
+      "content_domains": "Listening L1-L3 (audio-dependent)"
+    },
+    {
+      "ui_section": "Vocabulary Garden (Words and Expressions)",
+      "ui_contents_seen": "Word sets, collocations, word formation, flashcards",
+      "content_domains": "Vocabulary V1-V5"
+    },
+    {
+      "ui_section": "Matcha Test Room (Practice and Excel)",
+      "ui_contents_seen": "5 test cards, 3 modes, difficulty selector",
+      "content_domains": "Test Room structure and banks"
+    },
+    {
+      "ui_section": "Sticker Studio / Achievements",
+      "ui_contents_seen": "Rewards",
+      "content_domains": "Gamification triggers"
+    },
+    {
+      "ui_section": "Settings",
+      "ui_contents_seen": "-",
+      "content_domains": "-"
+    }
+  ],
+  "open_points": [
+    "Pronunciation, Writing Academy and Reading Academy have no dedicated sidebar entry in the mock-up. Proposed placement: Pronunciation and general Writing/Reading under 'English Library'; IELTS Writing/Reading under 'IELTS Academy'. Needs your/Manus's confirmation.",
+    "'My Library' (home button) is treated as the front door to My Learning Inbox (status tracking).",
+    "Mock-up shows 'Band 7.0+, 65%, 45 days left' and the date July 4, 2026 - treated as placeholder data, not as the learner's actual plan.",
+    "Mock-up lists 4 difficulty levels vs 5 in the spec (see Test Room)."
+  ]
+}

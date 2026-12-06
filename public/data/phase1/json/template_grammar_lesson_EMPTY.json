@@ -1,0 +1,38 @@
+{
+  "content_id": "GRAM-000",
+  "content_type": "lesson_grammar",
+  "title": "",
+  "category": "Grammar",
+  "level_cefr": "",
+  "level_label": "",
+  "language": "English with Arabic support",
+  "learning_objectives": [],
+  "explanation_en": "",
+  "explanation_ar": "",
+  "structures_formulas": [],
+  "forms": {
+    "positive": "",
+    "negative": "",
+    "question": ""
+  },
+  "examples": {
+    "general": [],
+    "academic": [],
+    "business": [],
+    "conversation": []
+  },
+  "common_mistakes": [],
+  "comparisons": [],
+  "practice_questions": [],
+  "answer_key": [],
+  "revision_summary": {
+    "en": "",
+    "ar": ""
+  },
+  "source_references": [],
+  "prerequisites": [],
+  "related_lessons": [],
+  "status_production": "planned",
+  "version": "0.0.0",
+  "_note": "Intentionally empty. Illustrates the schema only; contains no educational content."
+}

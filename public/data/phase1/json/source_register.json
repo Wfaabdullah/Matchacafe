@@ -1,0 +1,240 @@
+{
+  "register_version": "0.1.0",
+  "generated": "2026-12-06",
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": "IELTS 19 Academic: Authentic Practice Tests (Student's Book with Answers with Audio with Resource Bank)",
+      "authors": "Cambridge University Press & Assessment",
+      "publisher": "Cambridge University Press & Assessment",
+      "edition_year": "First published 2024",
+      "isbn": "978-1-009-45473-5",
+      "pdf_pages": 139,
+      "cefr_or_level": "IELTS Academic (all bands; test-format reference)",
+      "file_condition": "Mixed: PDF pages 1-20 have a text layer (front matter, introduction, start of Test 1). PDF pages 21-139 are image-only and need OCR.",
+      "verified_structure": {
+        "printed_contents": {
+          "Introduction": 4,
+          "Test 1": 10,
+          "Test 2": 33,
+          "Test 3": 55,
+          "Test 4": 78,
+          "Audioscripts": 99,
+          "Listening and Reading answer keys": 120,
+          "Sample Writing answers": 128,
+          "Sample answer sheets": 139,
+          "Acknowledgements": 143
+        },
+        "tests": 4,
+        "verified_test_format": "Listening: 4 parts, 40 items, approx. 30 min (heard once) + 10 min transfer. Reading: 3 sections, 40 items, 60 min. Writing: 2 tasks, 60 min (Task 1 >= 150 words ~20 min; Task 2 >= 250 words ~40 min; Task 2 counts double). Speaking: 3 parts, 11-14 min."
+      },
+      "page_note": "Printed contents run to p.143 but the PDF has 139 pages, so PDF page index does NOT equal printed page number. A page crosswalk must be built before any page-level citation is stored.",
+      "intended_use": "Exam-format reference, answer-key structure, analysis of the official sample Writing answers (to learn what Band-level writing looks like). Not a source of reusable text.",
+      "copyright_handling": "Official proprietary exam material. Do not reproduce passages, questions, scripts or sample answers. Use only brief attributed references (test/section/question number). All Matcha Cafe tests are newly written originals.",
+      "known_limitations": [
+        "No audio file included (title says 'with Audio')",
+        "Academic only - no General Training content",
+        "No teaching explanations - practice tests and answer keys only"
+      ],
+      "processing_status": "registered - front matter and introduction read; tests not yet processed",
+      "next_actions": [
+        "OCR PDF pages 21-139",
+        "Build PDF-to-printed page crosswalk",
+        "Catalogue question types per test/section",
+        "Catalogue the sample Writing answers (task type, topic only)"
+      ]
+    },
+    {
+      "source_id": "SRC-002",
+      "title": "English Grammar Exercises with Answers, Part 2: Your Quest Towards C2 (3045 multiple-choice items)",
+      "authors": "Daniel B. Smith",
+      "publisher": "Self-published (copyright holder: Daniel B. Smith)",
+      "edition_year": "(c) 2019",
+      "isbn": "not shown in pages read",
+      "pdf_pages": 398,
+      "cefr_or_level": "Not stated for Part 2 in the pages read. The introduction says the series has four levels and that Part 1 is Pre-intermediate (A2). Part 2's level is UNVERIFIED and must be determined from item difficulty.",
+      "file_condition": "Fully text-based; easy to extract.",
+      "verified_structure": {
+        "sections": [
+          "Introduction",
+          "Exercises (starts early in the file)",
+          "Answers",
+          "Conclusion"
+        ],
+        "topics_named_in_introduction": [
+          "Infinitive and Verb+ing",
+          "Articles",
+          "Phrasal Verbs",
+          "Indirect questions",
+          "Basic English Structures",
+          "English Tenses",
+          "Passive Voice",
+          "Conditionals",
+          "Modal Verbs",
+          "Prepositions",
+          "Reported Speech",
+          "Questions",
+          "Adjectives",
+          "Word Formation",
+          "Advanced English Structures"
+        ],
+        "item_format": "Numbered multiple-choice items with 3 options (a/b/c) in the items read."
+      },
+      "page_note": "Section boundaries (Answers, Conclusion) located by text search, not yet by page number.",
+      "intended_use": "Raw material for original grammar practice: topic coverage, item-type ideas, common error patterns. Items are re-written, never copied.",
+      "copyright_handling": "Copyrighted. Do not republish the item bank. Create original items inspired by the covered structures; cite as topic coverage only.",
+      "known_limitations": [
+        "Exercises and answer key only - no explanations observed in the exercise pages (answer section not yet inspected)",
+        "Self-published: at least one apparent typo seen ('Marry' for 'Mary'); every item must be independently checked before any use",
+        "No Arabic support",
+        "Three-option items are easier to guess than IELTS-style formats"
+      ],
+      "processing_status": "registered - introduction and first items read",
+      "next_actions": [
+        "Determine true difficulty level by sampling every 25th item",
+        "Build topic-to-item-range map (item number to page)",
+        "Audit answer key against a sample of 100 items"
+      ]
+    },
+    {
+      "source_id": "SRC-003",
+      "title": "Word List for Level C2 (based on the English Vocabulary Profile)",
+      "authors": "Compiled electronically by Efthimios Mavrogeorgiadis (toe.gr); data derived from English Vocabulary Profile / Cambridge Learner Corpus",
+      "publisher": "Unofficial compilation (not a Cambridge publication)",
+      "edition_year": "not stated",
+      "isbn": "n/a",
+      "pdf_pages": 1071,
+      "cefr_or_level": "CEFR C2",
+      "file_condition": "Fully text-based.",
+      "verified_structure": {
+        "entry_format": "Headword + IPA, part of speech (with [C]/[U]/[T]/[I] codes), guide word/sense, definition, 'Dictionary example', 'Learner example', and word-family lines for some entries.",
+        "approx_headword_lines_detected": 1792,
+        "approx_headword_note": "Rough pattern-match count, NOT a verified entry count."
+      },
+      "page_note": "Alphabetical; entries begin after the abbreviations page (~p.3-4).",
+      "intended_use": "Level tagging (is this word C2?), headword selection, IPA and word-family cross-checking, collocation/sense disambiguation.",
+      "copyright_handling": "Derived from Cambridge/English Profile data and compiled by a third party; licence status unclear. Use for selection and level tags only. Do not copy definitions or examples into Matcha Cafe content.",
+      "known_limitations": [
+        "C2 only - no B1/B2/C1 lists provided",
+        "IPA is British-style; American variants not given",
+        "Not every IELTS-useful word is C2 - the list is a tagging aid, not a study syllabus"
+      ],
+      "processing_status": "registered - front matter and first entries read",
+      "next_actions": [
+        "Parse into a headword table (word, POS, IPA, sense, level)",
+        "Verify the true entry count",
+        "Cross-match with SRC-005 index"
+      ]
+    },
+    {
+      "source_id": "SRC-004",
+      "title": "Cambridge Certificate in Advanced English 1 for Updated Exam, with Answers (CAE)",
+      "authors": "University of Cambridge ESOL Examinations",
+      "publisher": "Cambridge University Press",
+      "edition_year": "(c) 2008",
+      "isbn": "978-0-521-71442-6 (Student's Book with answers, per imprint page)",
+      "pdf_pages": 192,
+      "cefr_or_level": "CEFR C1 (per the book's own introduction)",
+      "file_condition": "Entirely image-only (no text layer). OCR required; tesseract is available in the workspace and produced usable text on a test of pages 2-9.",
+      "verified_structure": {
+        "tests": 4,
+        "papers_per_test": [
+          "Reading",
+          "Writing",
+          "Use of English",
+          "Listening",
+          "Speaking"
+        ],
+        "printed_pages_read": {
+          "Test 1": {
+            "Reading": 7,
+            "Writing": 16,
+            "Use of English": 18,
+            "Listening": 26,
+            "Speaking": 31
+          },
+          "Test 2": {
+            "Reading": 33,
+            "Writing": 42,
+            "Use of English": 44,
+            "Listening": 52,
+            "Speaking": 57
+          }
+        },
+        "note": "Contents for Tests 3-4 not yet read."
+      },
+      "page_note": "OCR contents page read for Tests 1-2 only.",
+      "intended_use": "C1-level reading/use-of-English skill ideas, writing-genre models (article, report, proposal, review), speaking-task formats. Not an IELTS format reference.",
+      "copyright_handling": "Official proprietary exam material (2008). Do not reproduce texts or questions.",
+      "known_limitations": [
+        "2008 exam format; the Cambridge C1 Advanced exam has since been revised, so task formats should be re-verified before being presented as current",
+        "Audio CDs not included",
+        "Scanned - OCR errors expected"
+      ],
+      "processing_status": "registered - cover, introduction and contents (partial) read via OCR",
+      "next_actions": [
+        "OCR full contents",
+        "Catalogue Use of English task types",
+        "Catalogue writing genres"
+      ]
+    },
+    {
+      "source_id": "SRC-005",
+      "title": "English Vocabulary in Use: Advanced, Third Edition (with answers and eBook)",
+      "authors": "Michael McCarthy and Felicity O'Dell (Unit 3-4 contributed by Joy Godwin)",
+      "publisher": "Cambridge University Press",
+      "edition_year": "Third Edition 2017 (first published 2002)",
+      "isbn": "978-1-316-63006-8",
+      "pdf_pages": 303,
+      "cefr_or_level": "CEFR C1-C2 (upper-intermediate to advanced per the introduction)",
+      "file_condition": "Text layer present. The file also contains cover/advert pages for related Cambridge titles, which add noise.",
+      "verified_structure": {
+        "units": 101,
+        "unit_format": "Two-page units: new language on the left page, exercises on the right page.",
+        "claimed_scope": "Over 3,000 new words and expressions (per the book's introduction).",
+        "answer_key_printed_page": 210,
+        "phonemic_symbols_printed_page": 276,
+        "index_printed_page": 277,
+        "sections_and_units": {
+          "Work and study": "1-7",
+          "People and relationships": "8-15",
+          "Leisure and lifestyle": "16-24",
+          "Travel": "25-27",
+          "The environment": "28-33",
+          "Society and institutions": "34-46",
+          "The media": "47-50",
+          "Health": "51-54",
+          "Technology": "55-58",
+          "Basic concepts": "59-71",
+          "Functional vocabulary": "72-78",
+          "Writing, style and being indirect (heading not captured)": "79-84",
+          "Words and meanings": "85-91",
+          "Fixed expressions and figurative language": "92-96",
+          "Language variation": "97-101"
+        },
+        "section_boundary_note": "Section names/boundaries were read from a flattened text extraction; boundaries at 79-84 and 85-96 should be re-checked against the page images."
+      },
+      "page_note": "Printed page numbers are known for units (e.g. Unit 1 = p.8); the PDF page offset is not yet calibrated.",
+      "intended_use": "Backbone for the Vocabulary Garden: themes, collocation sets, word formation, register, academic-writing vocabulary. Words are re-explained originally.",
+      "copyright_handling": "Copyrighted. List headwords and unit numbers for traceability; write original definitions, examples and exercises.",
+      "known_limitations": [
+        "C1-C2 only",
+        "Arabic meanings and IPA for each word must be added/verified by us",
+        "Business/finance coverage limited to a few units (e.g. 45-46)"
+      ],
+      "processing_status": "registered - front matter, full contents and introduction read",
+      "next_actions": [
+        "Parse index (p.277 onward) into a headword table with unit numbers",
+        "Calibrate PDF page offset",
+        "Extract unit-level headword lists"
+      ]
+    }
+  ],
+  "relation_types": {
+    "source_derived": "Concept/structure taken from a registered source (cite source+page)",
+    "own_explanation": "Our own educational explanation",
+    "new_example": "Newly written practice example",
+    "independent_research": "Fact researched outside the uploaded books (cite URL/title)"
+  }
+}

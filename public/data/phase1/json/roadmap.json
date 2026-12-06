@@ -1,0 +1,230 @@
+{
+  "phases": [
+    {
+      "phase": "Phase 1",
+      "name": "Project architecture (this package)",
+      "deliverables": "Blueprint, indexes, schemas, source register, coverage tracker, roadmap",
+      "gate": "YOU approve the architecture and answer the open decisions",
+      "status": "In review"
+    },
+    {
+      "phase": "Phase 1.5",
+      "name": "Pilot vertical slice (recommended)",
+      "deliverables": "One of each content type end-to-end: 1 grammar lesson, 1 vocabulary set (20 words), 1 reading passage + test, 1 dialogue, 1 model answer, 1 pronunciation lesson, 10 test items, validator run",
+      "gate": "Manus confirms the pilot imports and renders in the correct website sections",
+      "status": "Proposed"
+    },
+    {
+      "phase": "Phase 2",
+      "name": "Book processing",
+      "deliverables": "Source register v1 (page-level); extraction packages for SRC-001..005; OCR for SRC-001 (pp.21-139) and SRC-004; page crosswalks; 'new / covered / deeper / conflicting / lesson / test' decisions",
+      "gate": "Each extraction package reviewed",
+      "status": "Not started"
+    },
+    {
+      "phase": "Phase 3",
+      "name": "Content development (waves)",
+      "deliverables": "Wave A: IELTS Band 7 critical path. Wave B: General and professional English. Wave C: expansion",
+      "gate": "Package-by-package review before 'ready for import'",
+      "status": "Not started"
+    },
+    {
+      "phase": "Phase 4",
+      "name": "Test bank development",
+      "deliverables": "Original items, answer keys, distractor explanations, audio list",
+      "gate": "Item audit sample of 10% per bank",
+      "status": "Not started"
+    },
+    {
+      "phase": "Phase 5",
+      "name": "Manus handoff",
+      "deliverables": "Validated packages, import instructions, section placement guide",
+      "gate": "Import test passes",
+      "status": "Not started"
+    },
+    {
+      "phase": "Phase 6",
+      "name": "Continuous expansion",
+      "deliverables": "Process new books into the existing library with version history",
+      "gate": "Per book",
+      "status": "Ongoing"
+    }
+  ],
+  "waves": [
+    {
+      "wave": "Wave A",
+      "scope": "IELTS Band 7 critical path (target: usable within the 90-day window)",
+      "includes": [
+        "G2 Tenses",
+        "G3 Intermediate Grammar",
+        "G4 Advanced Grammar (selected)",
+        "G5 Additional Areas",
+        "G6 Grammar for IELTS Skills",
+        "W1",
+        "W2",
+        "W3",
+        "S1",
+        "S4",
+        "S5",
+        "R1",
+        "R2",
+        "L1",
+        "L2",
+        "V2",
+        "Test Room: Reading, Writing, Grammar and Vocabulary first; Listening after audio solution",
+        "P1-P3 and P6 for speaking"
+      ]
+    },
+    {
+      "wave": "Wave B",
+      "scope": "General and professional English",
+      "includes": [
+        "G1 Foundation (diagnostic-driven)",
+        "W4",
+        "W5",
+        "S2",
+        "S3",
+        "V1",
+        "V3",
+        "V4",
+        "V5",
+        "P4, P5, P7",
+        "R3",
+        "L3",
+        "Topic Wheel"
+      ]
+    },
+    {
+      "wave": "Wave C",
+      "scope": "Expansion and depth",
+      "includes": [
+        "W6",
+        "Remaining model-answer topic grid",
+        "Extra passage/script banks",
+        "Extra Test Room banks",
+        "Book-derived deep dives"
+      ]
+    }
+  ],
+  "package_plan": [
+    {
+      "package_id": "PKG-001",
+      "name": "Pilot vertical slice",
+      "domain": "Mixed",
+      "approx_size": "1 of each type",
+      "wave": "Phase 1.5"
+    },
+    {
+      "package_id": "PKG-010",
+      "name": "Grammar: Tenses part 1 (present and past)",
+      "domain": "Grammar",
+      "approx_size": "approx. 10 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-011",
+      "name": "Grammar: Tenses part 2 (perfect and future)",
+      "domain": "Grammar",
+      "approx_size": "approx. 12 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-012",
+      "name": "Grammar: Intermediate part 1",
+      "domain": "Grammar",
+      "approx_size": "approx. 12 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-013",
+      "name": "Grammar: Intermediate part 2",
+      "domain": "Grammar",
+      "approx_size": "approx. 12 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-014",
+      "name": "Grammar: Advanced for Band 7",
+      "domain": "Grammar",
+      "approx_size": "approx. 12 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-020",
+      "name": "Writing: IELTS Task 1 complete",
+      "domain": "Writing",
+      "approx_size": "approx. 11 lessons + model answers",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-021",
+      "name": "Writing: IELTS Task 2 complete",
+      "domain": "Writing",
+      "approx_size": "approx. 14 lessons + model answers",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-030",
+      "name": "Speaking: IELTS Parts 1-3",
+      "domain": "Speaking",
+      "approx_size": "approx. 14 lessons + dialogues/model responses",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-040",
+      "name": "Reading: skills and question types",
+      "domain": "Reading",
+      "approx_size": "approx. 24 lessons",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-050",
+      "name": "Vocabulary: IELTS/academic core",
+      "domain": "Vocabulary",
+      "approx_size": "approx. 10 sets",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-060",
+      "name": "Test Room: starter banks (Reading/Writing/Grammar-Vocab)",
+      "domain": "Tests",
+      "approx_size": "approx. 15 tests",
+      "wave": "Wave A"
+    },
+    {
+      "package_id": "PKG-070",
+      "name": "Pronunciation: sounds and stress",
+      "domain": "Pronunciation",
+      "approx_size": "approx. 20 lessons (audio blocked)",
+      "wave": "Wave A/B"
+    }
+  ],
+  "sizing_note": "Sizes are rough planning estimates to keep each package small enough to import and review. They are not commitments.",
+  "status_model": [
+    {
+      "status": "planned",
+      "meaning": "Listed in an approved index with an ID. No content exists.",
+      "exit_criterion": "Index approved"
+    },
+    {
+      "status": "researched",
+      "meaning": "Sources identified and mapped; explanations/facts verified; no learner-facing content yet.",
+      "exit_criterion": "Source map + research notes complete"
+    },
+    {
+      "status": "developed",
+      "meaning": "Full learner-facing content drafted to the schema (EN + AR, examples, exercises, answer key).",
+      "exit_criterion": "Schema-valid draft"
+    },
+    {
+      "status": "reviewed",
+      "meaning": "Second-pass check done: language accuracy, answer-key audit, Arabic review, copyright check.",
+      "exit_criterion": "Review checklist signed off"
+    },
+    {
+      "status": "ready_for_import",
+      "meaning": "Validated JSON/MD/CSV in a versioned package with manifest; imports cleanly into Manus.",
+      "exit_criterion": "Validator passes + import test OK"
+    }
+  ]
+}

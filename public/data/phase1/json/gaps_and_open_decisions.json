@@ -1,0 +1,131 @@
+{
+  "gaps": [
+    {
+      "area": "Learner profile",
+      "what_is_missing": "Current level, target date, weekly study hours, and which IELTS module (Academic vs General) is the priority. The 90-day plan cannot be sized without these. A diagnostic test is also needed.",
+      "needed": "Information from you",
+      "priority": "High"
+    },
+    {
+      "area": "Pronunciation",
+      "what_is_missing": "No pronunciation book uploaded; no audio. Needs a phonetics reference and an audio plan (TTS vs recorded).",
+      "needed": "Source book or independent research + audio",
+      "priority": "High"
+    },
+    {
+      "area": "Audio for all listening/pronunciation",
+      "what_is_missing": "SRC-001 'with audio' has no audio file here. Listening and pronunciation content stay 'blocked_audio' until an audio route is chosen.",
+      "needed": "Decision: TTS, human recordings or licensed audio",
+      "priority": "High"
+    },
+    {
+      "area": "IELTS Writing assessment criteria",
+      "what_is_missing": "Official public band descriptors are not in the uploaded files; they must be researched from ielts.org and cited.",
+      "needed": "Independent research",
+      "priority": "High"
+    },
+    {
+      "area": "IELTS Speaking and Writing method sources",
+      "what_is_missing": "SRC-001 offers practice tests and sample Writing answers only; no teaching text. Need a strategy-based source or original development after research.",
+      "needed": "Source book / research",
+      "priority": "Medium"
+    },
+    {
+      "area": "General Training IELTS",
+      "what_is_missing": "SRC-001 is Academic only; no GT letters or reading texts are provided.",
+      "needed": "GT source book or research",
+      "priority": "Medium"
+    },
+    {
+      "area": "Foundation levels (A1-B1)",
+      "what_is_missing": "All five books are intermediate-to-C2. Foundation grammar and vocabulary have no source.",
+      "needed": "Source books (e.g. Part 1 of the grammar series, mentioned inside SRC-002)",
+      "priority": "Medium"
+    },
+    {
+      "area": "Business English",
+      "what_is_missing": "Only light coverage (SRC-005 units 45-46). Needs a business English source or research.",
+      "needed": "Source book / research",
+      "priority": "Medium"
+    },
+    {
+      "area": "Academic vocabulary",
+      "what_is_missing": "No academic word list provided; research a published list and check its licence.",
+      "needed": "Independent research",
+      "priority": "Medium"
+    },
+    {
+      "area": "Arabic quality",
+      "what_is_missing": "Arabic explanations need a native-quality review process and a glossary of consistent grammar terms.",
+      "needed": "Reviewer / agreed glossary",
+      "priority": "High"
+    },
+    {
+      "area": "Grammar source quality",
+      "what_is_missing": "SRC-002 is self-published with at least one apparent typo and no explanations in the pages read; it cannot be treated as an authority.",
+      "needed": "Audit + an authoritative grammar reference",
+      "priority": "High"
+    },
+    {
+      "area": "Pending OCR and page crosswalks",
+      "what_is_missing": "SRC-001 pp.21-139 and all of SRC-004 are image-only. PDF page numbers differ from printed page numbers.",
+      "needed": "Phase 2 task",
+      "priority": "Medium"
+    },
+    {
+      "area": "C1 Advanced format currency",
+      "what_is_missing": "SRC-004 (2008) predates the current C1 Advanced format. Verify before presenting any format as current.",
+      "needed": "Research",
+      "priority": "Low"
+    },
+    {
+      "area": "Band-conversion tables",
+      "what_is_missing": "Raw score to estimated band conversion for Reading/Listening must come from published official guidance (not invented).",
+      "needed": "Independent research",
+      "priority": "Medium"
+    },
+    {
+      "area": "Gems / energy economy",
+      "what_is_missing": "The mock-up shows gems and an energy bar; no rules defined.",
+      "needed": "Decision (Manus/you)",
+      "priority": "Low"
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "D1",
+      "decision": "Learner starting level / target exam date / weekly hours",
+      "why": "Needed to size Wave A and the 13-week pathway. If unknown, Phase 1.5 will include a diagnostic test."
+    },
+    {
+      "id": "D2",
+      "decision": "Academic vs General Training priority",
+      "why": "Your spec lists both; the goal states Academic Band 7+. Proposed: Academic first, General Training letters in Wave B."
+    },
+    {
+      "id": "D3",
+      "decision": "Listening/pronunciation audio route",
+      "why": "Text-to-speech is fastest but must be labelled synthetic; human recordings are higher quality but slower."
+    },
+    {
+      "id": "D4",
+      "decision": "Section placement for Pronunciation, Writing and Reading",
+      "why": "These have no sidebar entry in the mock-up (see UI map)."
+    },
+    {
+      "id": "D5",
+      "decision": "5 vs 4 difficulty levels in the UI",
+      "why": "Data model keeps 5; UI choice is Manus's."
+    },
+    {
+      "id": "D6",
+      "decision": "Approve the pilot vertical slice (Phase 1.5) before mass production",
+      "why": "Recommended: it tests schemas, Arabic rendering and import before hundreds of lessons exist."
+    },
+    {
+      "id": "D7",
+      "decision": "Arabic review process",
+      "why": "Who reviews Arabic text? Agree a terminology glossary early."
+    }
+  ]
+}
